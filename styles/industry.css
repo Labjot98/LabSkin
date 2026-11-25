@@ -18,27 +18,19 @@
 
 .industry-hero {
   position: relative;
-
   height: calc(100vh - 88px);
   min-height: 620px;
-
   display: flex;
   align-items: center;
-
   padding: 0 40px;
-
   background: var(--industry-hero-image) center / cover no-repeat;
-
   overflow: hidden;
 }
-
-/* HERO OVERLAY */
 
 .industry-hero-overlay {
   position: absolute;
   inset: 0;
   z-index: 1;
-
   background: linear-gradient(
     90deg,
     rgba(15, 23, 42, 0.88) 0%,
@@ -48,12 +40,9 @@
   );
 }
 
-/* HERO CONTENT */
-
 .industry-hero-content {
   position: relative;
   z-index: 2;
-
   width: 100%;
   max-width: 1400px;
   margin: 0 auto;
@@ -63,12 +52,9 @@
   max-width: 760px;
 }
 
-/* HERO LABEL */
-
 .industry-hero-label {
   display: inline-block;
   margin-bottom: 20px;
-
   color: #0bb4aa;
   font-size: 13px;
   font-weight: 800;
@@ -76,11 +62,8 @@
   text-transform: uppercase;
 }
 
-/* HERO HEADING */
-
 .industry-hero h1 {
   margin: 0;
-
   color: #ffffff;
   font-size: clamp(52px, 6vw, 86px);
   font-weight: 800;
@@ -93,24 +76,20 @@
   color: #0bb4aa;
 }
 
-/* HERO DESCRIPTION */
-
 .industry-hero p {
   margin: 28px 0 0;
-
   color: rgba(255, 255, 255, 0.9);
   font-size: 19px;
   line-height: 1.75;
   letter-spacing: -0.02em;
 }
 
-/* HERO CTA BUTTONS */
+/* HERO BUTTONS */
 
 .industry-hero-actions {
   display: flex;
   align-items: center;
   gap: 16px;
-
   margin-top: 38px;
 }
 
@@ -118,23 +97,17 @@
 .industry-hero-secondary-btn {
   min-height: 56px;
   padding: 0 28px;
-
   display: inline-flex;
   align-items: center;
   justify-content: center;
-
   border-radius: 999px;
-
   font-size: 15px;
   font-weight: 800;
   text-decoration: none;
-
   transition:
     transform 0.25s ease,
     background 0.25s ease;
 }
-
-/* PRIMARY CTA */
 
 .industry-hero-primary-btn {
   background: #062c4d;
@@ -146,13 +119,10 @@
   transform: translateY(-3px);
 }
 
-/* SECONDARY CTA */
-
 .industry-hero-secondary-btn {
   color: #ffffff;
   background: rgba(255, 255, 255, 0.08);
   border: 1px solid rgba(255, 255, 255, 0.22);
-
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
@@ -161,6 +131,57 @@
   color: #ffffff;
   background: rgba(255, 255, 255, 0.15);
   transform: translateY(-3px);
+}
+
+/* ==================================================
+   INDUSTRY OVERVIEW — COMPACT
+================================================== */
+
+.industry-overview-section {
+  padding: 64px 0;
+  background: #ffffff;
+}
+
+.industry-overview-content {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.industry-overview-content .industry-section-label {
+  display: inline-block;
+  margin-bottom: 14px;
+}
+
+.industry-overview-content h2 {
+  max-width: 780px;
+  margin: 0 auto 24px;
+  color: #062c4d;
+  font-size: clamp(30px, 3.5vw, 44px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.05em;
+}
+
+.industry-overview-content h2 span {
+  display: block;
+  color: #0bb4aa;
+}
+
+.industry-overview-text {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.industry-overview-text p {
+  margin: 0 0 14px;
+  color: #536477;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.industry-overview-text p:last-child {
+  margin-bottom: 0;
 }
 
 /* ==================================================
@@ -176,44 +197,34 @@
   grid-template-columns:
     minmax(340px, 0.82fr)
     minmax(0, 1.2fr);
-
   gap: 48px;
   align-items: stretch;
 }
 
-/* ==================================================
-   APPLICATIONS IMAGE PANEL
-================================================== */
+/* APPLICATIONS IMAGE PANEL */
 
 .industry-applications-image {
   position: relative;
   min-height: 100%;
-
   overflow: hidden;
   border-radius: 22px;
-
   background: #062c4d;
 }
 
 .industry-applications-image img {
   position: absolute;
   inset: 0;
-
   width: 100%;
   height: 100%;
-
   display: block;
   object-fit: cover;
   object-position: center;
 }
 
-/* IMAGE OVERLAY */
-
 .industry-applications-overlay {
   position: absolute;
   inset: 0;
   z-index: 1;
-
   background: linear-gradient(
     180deg,
     rgba(4, 22, 42, 0.14) 0%,
@@ -222,21 +233,17 @@
   );
 }
 
-/* IMAGE INTRO */
-
 .industry-applications-intro {
   position: absolute;
   left: 36px;
   right: 36px;
   bottom: 36px;
   z-index: 2;
-
   max-width: 480px;
 }
 
 .industry-section-label {
   display: inline-block;
-
   color: #0bb4aa;
   font-size: 13px;
   font-weight: 800;
@@ -250,7 +257,6 @@
 
 .industry-applications-intro h2 {
   margin: 12px 0 0;
-
   color: #ffffff;
   font-size: clamp(42px, 4.2vw, 64px);
   font-weight: 800;
@@ -265,7 +271,6 @@
 .industry-applications-intro p {
   max-width: 410px;
   margin: 18px 0 0;
-
   color: rgba(255, 255, 255, 0.82);
   font-size: 15px;
   line-height: 1.6;
@@ -281,77 +286,58 @@
 
 .industry-application-row {
   position: relative;
-
   min-height: 88px;
   padding: 14px 16px 14px 0;
-
   display: grid;
   grid-template-columns: 68px minmax(0, 1fr);
   gap: 20px;
   align-items: center;
-
   border-bottom: 1px solid rgba(15, 23, 42, 0.11);
-
   transition:
     background 0.3s ease,
     padding 0.3s ease;
 }
 
-/* APPLICATION NUMBER */
-
 .industry-application-row .industry-application-number {
   position: relative;
   padding-right: 18px;
-
   display: flex;
   align-items: center;
-
   color: rgba(6, 44, 77, 0.17);
   font-size: 34px;
   font-weight: 800;
   line-height: 1;
   letter-spacing: -0.06em;
-
   transition: color 0.3s ease;
 }
 
 .industry-application-row .industry-application-number::after {
   content: "";
-
   position: absolute;
   top: 50%;
   right: 0;
-
   width: 1px;
   height: 38px;
-
   background: rgba(15, 23, 42, 0.13);
   transform: translateY(-50%);
 }
 
-/* APPLICATION CONTENT */
-
 .industry-application-content h3 {
   margin: 0 0 5px;
-
   color: #062c4d;
   font-size: clamp(20px, 1.6vw, 24px);
   font-weight: 800;
   line-height: 1.2;
   letter-spacing: -0.04em;
-
   transition: color 0.3s ease;
 }
 
 .industry-application-content p {
   margin: 0;
-
   color: #536477;
   font-size: 13px;
   line-height: 1.55;
 }
-
-/* HOVER EFFECT */
 
 .industry-application-row:hover {
   padding-left: 16px;
@@ -371,8 +357,6 @@
   background: #ffffff;
 }
 
-/* SECTION HEADING */
-
 .industry-models-heading {
   max-width: 850px;
   margin: 0 auto 36px;
@@ -385,7 +369,6 @@
 
 .industry-models-heading h2 {
   margin: 0;
-
   color: #062c4d;
   font-size: clamp(42px, 5vw, 68px);
   font-weight: 800;
@@ -401,33 +384,30 @@
 .industry-models-heading p {
   max-width: 620px;
   margin: 18px auto 0;
-
   color: #536477;
   font-size: 16px;
   line-height: 1.7;
 }
 
 /* ==================================================
-   MODELS GRID
+   MODELS GRID — AUTOMATIC CENTRING
 ================================================== */
 
 .industry-models-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 24px;
 }
 
-/* MODEL CARD */
-
 .industry-model-card {
+  flex: 0 1 calc((100% - 48px) / 3);
+  min-width: 0;
   display: flex;
   flex-direction: column;
-
   border: 1px solid rgba(6, 44, 77, 0.1);
   border-radius: 20px;
-
   background: #f4f9fd;
-
   transition:
     transform 0.3s ease,
     border-color 0.3s ease,
@@ -440,22 +420,17 @@
   box-shadow: 0 20px 45px rgba(6, 44, 77, 0.07);
 }
 
-/* MODEL CONTENT */
-
 .industry-model-content {
   flex: 1;
   min-height: 0;
-
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-
   padding: 32px;
 }
 
 .industry-model-content h3 {
   margin: 0 0 14px;
-
   color: #062c4d;
   font-size: clamp(30px, 3vw, 42px);
   font-weight: 800;
@@ -465,26 +440,20 @@
 
 .industry-model-content p {
   margin: 0 0 26px;
-
   color: #536477;
   font-size: 15px;
   line-height: 1.75;
 }
 
-/* MODEL LINK */
-
 .industry-model-link {
   margin-top: auto;
-
   display: inline-flex;
   align-items: center;
   gap: 14px;
-
   color: #062c4d;
   font-size: 14px;
   font-weight: 800;
   text-decoration: none;
-
   transition:
     gap 0.3s ease,
     color 0.3s ease;
@@ -525,8 +494,8 @@
     padding: 56px 0;
   }
 
-  .industry-models-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .industry-model-card {
+    flex-basis: calc((100% - 24px) / 2);
   }
 }
 
@@ -547,6 +516,14 @@
 
   .industry-hero p {
     font-size: 17px;
+  }
+
+  .industry-overview-section {
+    padding: 52px 0;
+  }
+
+  .industry-overview-content h2 {
+    font-size: clamp(28px, 4vw, 38px);
   }
 }
 
@@ -577,7 +554,6 @@
   .industry-application-row {
     min-height: 88px;
     padding: 14px 0;
-
     grid-template-columns: 58px minmax(0, 1fr);
     gap: 16px;
   }
@@ -620,7 +596,6 @@
     height: auto;
     min-height: 640px;
     align-items: flex-end;
-
     padding: 100px 20px 64px;
     background-position: center;
   }
@@ -660,6 +635,28 @@
     width: 100%;
   }
 
+  /* OVERVIEW */
+
+  .industry-overview-section {
+    padding: 44px 0;
+  }
+
+  .industry-overview-content .industry-section-label {
+    margin-bottom: 12px;
+  }
+
+  .industry-overview-content h2 {
+    font-size: clamp(27px, 7vw, 34px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+  }
+
+  .industry-overview-text p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+
   /* SHARED SECTION SPACING */
 
   .industry-applications-section,
@@ -682,8 +679,11 @@
   }
 
   .industry-models-grid {
-    grid-template-columns: 1fr;
     gap: 18px;
+  }
+
+  .industry-model-card {
+    flex-basis: 100%;
   }
 
   .industry-model-content {

@@ -1,0 +1,2601 @@
+/* ==================================================
+   SERVICE PAGE — GLOBAL LAYOUT
+================================================== */
+
+.service-page-container {
+  width: min(1400px, calc(100% - 80px));
+  margin-inline: auto;
+}
+
+/* ==================================================
+   SERVICE HERO
+================================================== */
+
+.service-hero {
+  position: relative;
+  min-height: max(620px, calc(100vh - 88px));
+
+  display: flex;
+  align-items: center;
+
+  padding: 64px 40px;
+
+  background: var(--primary);
+  background-image: var(--service-hero-image);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+}
+
+.service-hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+
+  background: linear-gradient(
+    90deg,
+    rgba(15, 23, 42, 0.88) 0%,
+    rgba(15, 23, 42, 0.76) 36%,
+    rgba(15, 23, 42, 0.4) 70%,
+    rgba(15, 23, 42, 0.18) 100%
+  );
+
+  pointer-events: none;
+}
+
+.service-hero-content {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.service-hero-content > * {
+  max-width: 760px;
+}
+
+/* ==================================================
+   HERO TYPOGRAPHY
+================================================== */
+
+.service-hero-label {
+  display: inline-block;
+  margin-bottom: 20px;
+
+  color: #0bb4aa;
+
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.service-hero h1 {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: clamp(52px, 6vw, 86px);
+  font-weight: 800;
+  line-height: 0.96;
+  letter-spacing: -0.065em;
+}
+
+.service-hero h1 span {
+  display: block;
+  color: #0bb4aa;
+}
+
+.service-hero p {
+  margin: 28px 0 0;
+
+  color: rgba(255, 255, 255, 0.9);
+
+  font-size: 19px;
+  line-height: 1.75;
+  letter-spacing: -0.02em;
+}
+
+/* ==================================================
+   HERO BUTTONS
+================================================== */
+
+.service-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+
+  margin-top: 38px;
+}
+
+.service-hero-primary-btn,
+.service-hero-secondary-btn {
+  min-height: 56px;
+  padding: 0 28px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 999px;
+
+  font-size: 15px;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+/* PRIMARY BUTTON */
+
+.service-hero-primary-btn {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.service-hero-primary-btn:hover {
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+/* SECONDARY BUTTON */
+
+.service-hero-secondary-btn {
+  color: #ffffff;
+
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.service-hero-secondary-btn:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.15);
+  transform: translateY(-3px);
+}
+
+.service-hero-actions a:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 5px;
+}
+
+/* ==================================================
+   RESPONSIVE — TABLET
+================================================== */
+
+@media (max-width: 900px) {
+  .service-page-container {
+    width: min(1400px, calc(100% - 48px));
+  }
+
+  .service-hero {
+    min-height: max(600px, calc(100vh - 76px));
+    padding: 64px 24px;
+  }
+
+  .service-hero h1 {
+    font-size: clamp(44px, 12vw, 68px);
+  }
+
+  .service-hero p {
+    font-size: 17px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+  .service-page-container {
+    width: min(1400px, calc(100% - 32px));
+  }
+
+  .service-hero {
+    min-height: 640px;
+    align-items: flex-end;
+
+    padding: 100px 20px 64px;
+
+    background-position: center;
+  }
+
+  .service-hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(15, 23, 42, 0.18) 0%,
+      rgba(15, 23, 42, 0.56) 42%,
+      rgba(15, 23, 42, 0.92) 100%
+    );
+  }
+
+  .service-hero-label {
+    margin-bottom: 18px;
+    font-size: 11px;
+  }
+
+  .service-hero h1 {
+    font-size: clamp(40px, 13vw, 54px);
+  }
+
+  .service-hero p {
+    margin-top: 22px;
+
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .service-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+
+    margin-top: 30px;
+  }
+
+  .service-hero-primary-btn,
+  .service-hero-secondary-btn {
+    width: 100%;
+  }
+}
+
+/* ==================================================
+   ACCESSIBILITY
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-hero-primary-btn,
+  .service-hero-secondary-btn {
+    transition: none;
+  }
+
+  .service-hero-primary-btn:hover,
+  .service-hero-secondary-btn:hover {
+    transform: none;
+  }
+}
+/* ==================================================
+   SHARED SECTION LABEL
+================================================== */
+
+.service-section-label {
+  display: inline-block;
+  margin-bottom: 18px;
+
+  color: #0bb4aa;
+
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* ==================================================
+   SERVICE OVERVIEW
+================================================== */
+
+.service-overview-section {
+  padding: 72px 0;
+  background: #ffffff;
+}
+
+.service-overview-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
+  gap: clamp(48px, 6vw, 100px);
+  align-items: center;
+}
+
+/* ==================================================
+   OVERVIEW HEADING
+================================================== */
+
+.service-overview-heading h2 {
+  margin: 0;
+
+  color: var(--primary);
+
+  font-size: clamp(42px, 4.5vw, 64px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+}
+
+.service-overview-heading h2 span {
+  display: block;
+  color: #0bb4aa;
+}
+
+/* ==================================================
+   OVERVIEW CONTENT
+================================================== */
+
+.service-overview-content p {
+  margin: 0 0 18px;
+
+  color: var(--text);
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.service-overview-content p:last-child {
+  margin-bottom: 0;
+}
+
+.service-overview-content .service-overview-lead {
+  margin-bottom: 22px;
+
+  color: var(--primary);
+
+  font-size: clamp(21px, 2vw, 27px);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -0.035em;
+}
+
+/* ==================================================
+   RESPONSIVE — TABLET
+================================================== */
+
+@media (max-width: 1000px) {
+  .service-overview-section {
+    padding: 64px 0;
+  }
+
+  .service-overview-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .service-overview-heading {
+    max-width: 720px;
+  }
+
+  .service-overview-heading h2 {
+    font-size: clamp(38px, 7vw, 56px);
+  }
+
+  .service-overview-content {
+    max-width: 850px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+  .service-overview-section {
+    padding: 48px 0;
+  }
+
+  .service-overview-grid {
+    gap: 24px;
+  }
+
+  .service-section-label {
+    margin-bottom: 14px;
+    font-size: 11px;
+  }
+
+  .service-overview-heading h2 {
+    font-size: clamp(34px, 9vw, 44px);
+    line-height: 1.08;
+    letter-spacing: -0.05em;
+  }
+
+  .service-overview-content .service-overview-lead {
+    margin-bottom: 18px;
+    font-size: 21px;
+    line-height: 1.45;
+  }
+
+  .service-overview-content p {
+    margin-bottom: 14px;
+    font-size: 14px;
+    line-height: 1.75;
+  }
+}
+/* ==================================================
+   TESTING SERVICES
+================================================== */
+
+.service-testing-section {
+  padding: 72px 0;
+  background: #f5f7f8;
+  scroll-margin-top: 100px;
+}
+
+/* ==================================================
+   SECTION HEADING
+================================================== */
+
+.service-testing-heading {
+  max-width: 850px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.service-testing-heading h2 {
+  margin: 0;
+
+  color: var(--primary);
+
+  font-size: clamp(42px, 4.5vw, 64px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+}
+
+.service-testing-heading h2 span {
+  display: block;
+  color: #0bb4aa;
+}
+
+.service-testing-heading > p {
+  max-width: 680px;
+  margin: 20px auto 0;
+
+  color: var(--text, #475569);
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ==================================================
+   TESTING SERVICES GRID
+================================================== */
+
+.service-testing-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Centre the final two cards */
+
+.service-testing-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.service-testing-card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+/* ==================================================
+   SERVICE CARD
+================================================== */
+
+.service-testing-card {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+
+  grid-column: span 2;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  min-height: 500px;
+  padding: 28px;
+
+  background: #082d4b;
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  box-shadow: 0 12px 32px rgba(8, 45, 75, 0.1);
+
+  transition: box-shadow 0.35s ease;
+}
+
+/* ==================================================
+   BACKGROUND IMAGE
+================================================== */
+
+.service-testing-card::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+
+  background-image: var(--card-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  transition: transform 0.6s ease;
+}
+
+/* ==================================================
+   GRADIENT OVERLAY
+================================================== */
+
+.service-testing-card::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background: linear-gradient(
+    180deg,
+    rgba(5, 25, 42, 0.25) 0%,
+    rgba(5, 25, 42, 0.65) 35%,
+    rgba(5, 25, 42, 0.88) 70%,
+    rgba(5, 25, 42, 0.98) 100%
+  );
+
+  pointer-events: none;
+}
+
+/* ==================================================
+   CARD HOVER
+================================================== */
+
+.service-testing-card:hover {
+  box-shadow: 0 20px 45px rgba(8, 45, 75, 0.18);
+}
+
+.service-testing-card:hover::before {
+  transform: scale(1.06);
+}
+
+/* ==================================================
+   CARD CONTENT
+================================================== */
+
+.service-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.service-card-content h3 {
+  margin: 0 0 14px;
+
+  color: #ffffff;
+
+  font-size: clamp(26px, 2.5vw, 34px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+.service-card-content > p {
+  margin: 0 0 18px;
+
+  color: rgba(255, 255, 255, 0.88);
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* ==================================================
+   CARD CAPABILITIES
+================================================== */
+
+.service-card-content ul {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  margin: 0 0 24px;
+  padding: 0;
+
+  list-style: none;
+}
+
+.service-card-content li {
+  position: relative;
+
+  padding-left: 16px;
+
+  color: rgba(255, 255, 255, 0.95);
+
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+.service-card-content li::before {
+  content: "";
+
+  position: absolute;
+  top: 8px;
+  left: 0;
+
+  width: 5px;
+  height: 5px;
+
+  background: #0bb4aa;
+  border-radius: 50%;
+}
+
+/* ==================================================
+   CARD CTA
+================================================== */
+
+.service-card-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+  min-height: 46px;
+  max-width: 100%;
+  padding: 12px 22px;
+
+  background: #ffffff;
+  color: var(--primary);
+
+  border-radius: 999px;
+
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.service-card-btn:hover {
+  background: #0bb4aa;
+  color: #ffffff;
+  transform: translateY(-3px);
+}
+
+.service-card-btn:focus-visible {
+  outline: 2px solid #50d5cc;
+  outline-offset: 5px;
+}
+
+/* ==================================================
+   RESPONSIVE — SMALL DESKTOP
+================================================== */
+
+@media (max-width: 1200px) {
+  .service-testing-grid {
+    gap: 20px;
+  }
+
+  .service-testing-card {
+    padding: 24px;
+  }
+
+  .service-card-content h3 {
+    font-size: 28px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — TABLET
+================================================== */
+
+@media (max-width: 1000px) {
+  .service-testing-section {
+    padding: 64px 0;
+  }
+
+  .service-testing-heading {
+    margin-bottom: 32px;
+  }
+
+  .service-testing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 740px;
+    gap: 20px;
+  }
+
+  .service-testing-card,
+  .service-testing-card:nth-child(4) {
+    grid-column: auto;
+  }
+
+  .service-testing-card:nth-child(5) {
+    grid-column: 1 / -1;
+    width: calc((100% - 20px) / 2);
+    justify-self: center;
+  }
+
+  .service-testing-card {
+    min-height: 480px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+  .service-testing-section {
+    padding: 48px 0;
+  }
+
+  .service-testing-heading {
+    margin-bottom: 28px;
+  }
+
+  .service-testing-heading h2 {
+    font-size: clamp(34px, 9vw, 44px);
+    line-height: 1.08;
+    letter-spacing: -0.05em;
+  }
+
+  .service-testing-heading > p {
+    margin-top: 16px;
+    font-size: 14px;
+  }
+
+  .service-testing-grid {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    gap: 20px;
+  }
+
+  .service-testing-card,
+  .service-testing-card:nth-child(4),
+  .service-testing-card:nth-child(5) {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  .service-testing-card {
+    min-height: 460px;
+    padding: 24px;
+    border-radius: 20px;
+  }
+
+  .service-card-content h3 {
+    margin-bottom: 12px;
+    font-size: 28px;
+  }
+
+  .service-card-content > p {
+    margin-bottom: 16px;
+    font-size: 14px;
+  }
+
+  .service-card-content ul {
+    gap: 7px;
+    margin-bottom: 20px;
+  }
+}
+
+/* ==================================================
+   ACCESSIBILITY
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-testing-card,
+  .service-testing-card::before,
+  .service-card-btn {
+    transition: none;
+  }
+
+  .service-testing-card:hover::before,
+  .service-card-btn:hover {
+    transform: none;
+  }
+}
+/* ==================================================
+   RESEARCH & TESTING APPLICATIONS
+================================================== */
+
+.service-applications-section {
+  --applications-navbar-height: 80px;
+
+  box-sizing: border-box;
+
+  min-height: calc(100svh - var(--applications-navbar-height));
+
+  padding: clamp(24px, 4vh, 48px) 0;
+
+  display: flex;
+  align-items: center;
+
+  background: #ffffff;
+
+  scroll-margin-top: var(--applications-navbar-height);
+}
+
+.service-applications-section .service-page-container {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 3vh, 32px);
+}
+
+/* ==================================================
+   SECTION HEADING
+================================================== */
+
+.service-applications-heading {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.service-applications-heading h2 {
+  margin: 0;
+
+  color: var(--primary);
+
+  font-size: clamp(36px, 4vw, 56px);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.06em;
+}
+
+.service-applications-heading h2 span {
+  color: #0bb4aa;
+}
+
+.service-applications-heading > p {
+  max-width: 760px;
+  margin: 14px auto 0;
+
+  color: var(--text, #475569);
+
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* ==================================================
+   APPLICATIONS LAYOUT
+================================================== */
+
+.service-applications-layout {
+  display: grid;
+  grid-template-columns: minmax(250px, 0.8fr) minmax(0, 2fr);
+  align-items: stretch;
+  gap: 24px;
+
+  width: 100%;
+  max-width: 1200px;
+
+  margin: 0 auto;
+
+  min-height: 440px;
+
+  height: clamp(
+    440px,
+    calc(100svh - var(--applications-navbar-height) - 210px),
+    640px
+  );
+}
+
+/* ==================================================
+   VERTICAL TABS
+================================================== */
+
+.service-applications-tabs {
+  display: grid;
+  grid-template-rows: repeat(12, minmax(0, 1fr));
+  gap: 5px;
+
+  min-height: 0;
+}
+
+.service-application-tab {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  width: 100%;
+  min-width: 0;
+
+  padding: 5px 18px;
+
+  background: #f5f7f8;
+  border: 1px solid transparent;
+  border-radius: 8px;
+
+  color: var(--primary);
+
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: left;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.service-application-tab i {
+  flex-shrink: 0;
+
+  color: #94a3b8;
+  font-size: 10px;
+
+  transition:
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+.service-application-tab:hover {
+  background: #edf8f7;
+  border-color: rgba(11, 180, 170, 0.2);
+}
+
+.service-application-tab:hover i {
+  color: #0bb4aa;
+  transform: translateX(3px);
+}
+
+/* Active Tab */
+
+.service-application-tab.active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #ffffff;
+}
+
+.service-application-tab.active i {
+  color: #50d5cc;
+}
+
+.service-application-tab:focus-visible {
+  outline: 2px solid #0bb4aa;
+  outline-offset: 2px;
+}
+
+/* ==================================================
+   APPLICATION CONTENT PANEL
+================================================== */
+
+.service-application-panel {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+
+  min-width: 0;
+  min-height: 0;
+
+  background: #082d4b;
+  border-radius: 24px;
+
+  overflow: hidden;
+}
+
+/* ==================================================
+   APPLICATION IMAGE
+================================================== */
+
+.service-application-image {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+}
+
+.service-application-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Gradient Overlay */
+
+.service-application-panel::after {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background: linear-gradient(
+    180deg,
+    rgba(5, 25, 42, 0.04) 0%,
+    rgba(5, 25, 42, 0.15) 25%,
+    rgba(5, 25, 42, 0.65) 55%,
+    rgba(5, 25, 42, 0.95) 100%
+  );
+
+  pointer-events: none;
+}
+
+/* ==================================================
+   APPLICATION CONTENT
+================================================== */
+
+.service-application-content {
+  max-width: 680px;
+  padding: clamp(28px, 4vw, 48px);
+}
+
+.service-application-content h3 {
+  margin: 0 0 16px;
+
+  color: #ffffff;
+
+  font-size: clamp(32px, 3.5vw, 48px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.045em;
+}
+
+.service-application-content > p {
+  max-width: 560px;
+  margin: 0 0 24px;
+
+  color: rgba(255, 255, 255, 0.9);
+
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* ==================================================
+   APPLICATION CTA
+================================================== */
+
+.service-application-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+
+  min-height: 46px;
+  padding: 12px 24px;
+
+  background: #ffffff;
+  border-radius: 999px;
+
+  color: var(--primary);
+
+  font-size: 13px;
+  font-weight: 800;
+  text-decoration: none;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.service-application-btn i {
+  font-size: 12px;
+  transition: transform 0.25s ease;
+}
+
+.service-application-btn:hover {
+  background: #0bb4aa;
+  color: #ffffff;
+}
+
+.service-application-btn:hover i {
+  transform: translateX(4px);
+}
+
+.service-application-btn:focus-visible {
+  outline: 2px solid #50d5cc;
+  outline-offset: 4px;
+}
+
+/* ==================================================
+   CONTENT TRANSITION
+================================================== */
+
+.service-application-panel.is-changing .service-application-content {
+  animation: applicationFadeIn 0.35s ease both;
+}
+
+@keyframes applicationFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==================================================
+   MOBILE SELECTOR
+================================================== */
+
+.service-applications-mobile {
+  display: none;
+}
+
+/* ==================================================
+   COMPACT DESKTOP HEIGHT
+================================================== */
+
+@media (min-width: 901px) and (max-height: 800px) {
+  .service-applications-section {
+    padding: 24px 0;
+  }
+
+  .service-applications-section .service-page-container {
+    gap: 20px;
+  }
+
+  .service-applications-heading h2 {
+    font-size: clamp(32px, 3.5vw, 44px);
+  }
+
+  .service-applications-heading > p {
+    margin-top: 10px;
+    font-size: 13px;
+  }
+
+  .service-applications-layout {
+    min-height: 400px;
+
+    height: clamp(
+      400px,
+      calc(100svh - var(--applications-navbar-height) - 160px),
+      540px
+    );
+  }
+
+  .service-applications-tabs {
+    gap: 4px;
+  }
+
+  .service-application-tab {
+    padding: 3px 14px;
+    font-size: 12px;
+  }
+
+  .service-application-content {
+    padding: 32px;
+  }
+}
+
+/* ==================================================
+   TABLET
+================================================== */
+
+@media (max-width: 900px) {
+  .service-applications-section {
+    min-height: auto;
+    padding: 56px 0;
+  }
+
+  .service-applications-layout {
+    grid-template-columns: 1fr;
+    gap: 16px;
+
+    height: auto;
+    min-height: 0;
+  }
+
+  .service-applications-tabs {
+    display: none;
+  }
+
+  .service-applications-mobile {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .service-applications-mobile label {
+    color: var(--primary);
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .service-applications-mobile select {
+    box-sizing: border-box;
+
+    width: 100%;
+    min-height: 52px;
+    padding: 14px 18px;
+
+    background: #f5f7f8;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    color: var(--primary);
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+  }
+
+  .service-application-panel {
+    min-height: 440px;
+  }
+}
+
+/* ==================================================
+   MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+  .service-applications-section {
+    padding: 48px 0;
+  }
+
+  .service-applications-heading h2 {
+    font-size: clamp(34px, 9vw, 44px);
+    letter-spacing: -0.05em;
+  }
+
+  .service-applications-heading h2 span {
+    display: block;
+  }
+
+  .service-applications-heading > p {
+    margin-top: 12px;
+    font-size: 14px;
+  }
+
+  .service-application-panel {
+    min-height: 400px;
+    border-radius: 20px;
+  }
+
+  .service-application-content {
+    padding: 24px;
+  }
+
+  .service-application-content h3 {
+    margin-bottom: 12px;
+    font-size: 32px;
+  }
+
+  .service-application-content > p {
+    margin-bottom: 20px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+}
+
+/* ==================================================
+   ACCESSIBILITY
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-application-tab,
+  .service-application-tab i,
+  .service-application-btn,
+  .service-application-btn i {
+    transition: none;
+  }
+
+  .service-application-panel.is-changing .service-application-content {
+    animation: none;
+  }
+}
+/* ==================================================
+   LABSKIN TESTING PLATFORM
+================================================== */
+
+.service-platform-section {
+  --platform-navbar-height: 80px;
+
+  box-sizing: border-box;
+  min-height: calc(100svh - var(--platform-navbar-height));
+
+  display: flex;
+  align-items: center;
+
+  padding: clamp(24px, 4vh, 48px) 0;
+
+  background: #f5f7f8;
+
+  scroll-margin-top: var(--platform-navbar-height);
+}
+
+/* ==================================================
+   PLATFORM GRID
+================================================== */
+
+.service-platform-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
+}
+
+/* ==================================================
+   PLATFORM IMAGE
+================================================== */
+
+.service-platform-image {
+  position: relative;
+
+  align-self: stretch;
+  min-height: 0;
+
+  background: #e2e8f0;
+  border-radius: 24px;
+
+  overflow: hidden;
+}
+
+.service-platform-image img {
+  position: absolute;
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.6s ease;
+}
+
+.service-platform-image:hover img {
+  transform: scale(1.04);
+}
+
+/* ==================================================
+   PLATFORM CONTENT
+================================================== */
+
+.service-platform-content {
+  min-width: 0;
+}
+
+.service-platform-content h2 {
+  margin: 0 0 clamp(14px, 2vh, 24px);
+
+  color: var(--primary);
+
+  font-size: clamp(36px, min(4vw, 6vh), 56px);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.065em;
+}
+
+.service-platform-content h2 span {
+  display: block;
+  color: #0bb4aa;
+}
+
+.service-platform-content > p {
+  margin: 0 0 clamp(10px, 1.5vh, 16px);
+
+  color: var(--text, #475569);
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.service-platform-content > .service-platform-lead {
+  color: var(--primary);
+
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+
+/* ==================================================
+   CONSTRUCT SPECIFICATIONS
+================================================== */
+
+.service-platform-specifications {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  margin: clamp(16px, 2.5vh, 28px) 0;
+  padding: clamp(16px, 2.5vh, 24px) 0;
+
+  border-top: 1px solid #dce4e8;
+  border-bottom: 1px solid #dce4e8;
+}
+
+.service-platform-spec {
+  min-width: 0;
+}
+
+.service-platform-spec:first-child {
+  padding-right: 24px;
+  border-right: 1px solid #dce4e8;
+}
+
+.service-platform-spec:last-child {
+  padding-left: 28px;
+}
+
+.service-platform-spec strong {
+  display: block;
+  margin-bottom: 8px;
+
+  color: #0bb4aa;
+
+  font-size: clamp(38px, min(4.5vw, 6vh), 58px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+
+.service-platform-spec strong span {
+  font-size: 0.45em;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.service-platform-spec h3 {
+  margin: 0 0 4px;
+
+  color: var(--primary);
+
+  font-size: 17px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.service-platform-spec p {
+  margin: 0;
+
+  color: var(--text, #475569);
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* ==================================================
+   PLATFORM BENEFITS
+================================================== */
+
+.service-platform-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 20px;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.service-platform-benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+
+  color: var(--primary);
+
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.service-platform-benefits li i {
+  flex-shrink: 0;
+
+  margin-top: 3px;
+
+  color: #0bb4aa;
+  font-size: 14px;
+}
+
+/* ==================================================
+   RESPONSIVE — COMPACT DESKTOP
+================================================== */
+
+@media (min-width: 901px) and (max-height: 800px) {
+  .service-platform-section {
+    padding: 24px 0;
+  }
+
+  .service-platform-grid {
+    gap: 40px;
+  }
+
+  .service-platform-content h2 {
+    margin-bottom: 14px;
+    font-size: clamp(32px, min(3.5vw, 5.5vh), 44px);
+  }
+
+  .service-platform-content > p {
+    margin-bottom: 10px;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .service-platform-content > .service-platform-lead {
+    font-size: 15px;
+  }
+
+  .service-platform-specifications {
+    margin: 18px 0;
+    padding: 16px 0;
+  }
+
+  .service-platform-spec strong {
+    font-size: 42px;
+  }
+
+  .service-platform-spec h3 {
+    font-size: 16px;
+  }
+
+  .service-platform-spec p {
+    font-size: 12px;
+  }
+
+  .service-platform-benefits {
+    gap: 10px 16px;
+  }
+
+  .service-platform-benefits li {
+    font-size: 12px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — TABLET
+================================================== */
+
+@media (max-width: 900px) {
+  .service-platform-section {
+    min-height: auto;
+    padding: 64px 0;
+  }
+
+  .service-platform-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .service-platform-image {
+    aspect-ratio: 16 / 9;
+  }
+
+  .service-platform-content h2 {
+    font-size: clamp(38px, 6vw, 52px);
+  }
+
+  .service-platform-content > p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .service-platform-specifications {
+    margin: 24px 0;
+    padding: 20px 0;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+  .service-platform-section {
+    padding: 48px 0;
+  }
+
+  .service-platform-grid {
+    gap: 24px;
+  }
+
+  .service-platform-image {
+    aspect-ratio: 4 / 3;
+    border-radius: 20px;
+  }
+
+  .service-platform-content h2 {
+    margin-bottom: 18px;
+
+    font-size: clamp(34px, 9vw, 44px);
+    line-height: 1.08;
+    letter-spacing: -0.05em;
+  }
+
+  .service-platform-content > .service-platform-lead {
+    font-size: 15px;
+  }
+
+  .service-platform-specifications {
+    margin: 20px 0;
+    padding: 20px 0;
+  }
+
+  .service-platform-spec:first-child {
+    padding-right: 16px;
+  }
+
+  .service-platform-spec:last-child {
+    padding-left: 20px;
+  }
+
+  .service-platform-spec strong {
+    font-size: 42px;
+  }
+
+  .service-platform-spec h3 {
+    font-size: 16px;
+  }
+
+  .service-platform-spec p {
+    font-size: 12px;
+  }
+
+  .service-platform-benefits {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .service-platform-benefits li {
+    font-size: 13px;
+  }
+}
+
+/* ==================================================
+   ACCESSIBILITY
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-platform-image img {
+    transition: none;
+  }
+
+  .service-platform-image:hover img {
+    transform: none;
+  }
+}
+/* ==================================================
+   THE LABSKIN ADVANTAGE
+================================================== */
+
+.service-advantages-section {
+  --advantages-navbar-height: 80px;
+
+  box-sizing: border-box;
+  min-height: calc(100svh - var(--advantages-navbar-height));
+
+  display: flex;
+  align-items: center;
+
+  padding: clamp(24px, 4vh, 48px) 0;
+
+  background: var(--primary, #082d4b);
+
+  scroll-margin-top: var(--advantages-navbar-height);
+}
+
+/* ==================================================
+   ADVANTAGES GRID
+================================================== */
+
+.service-advantages-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(40px, 6vw, 90px);
+}
+
+/* ==================================================
+   INTRODUCTION
+================================================== */
+
+.service-advantages-intro {
+  min-width: 0;
+}
+
+.service-advantages-intro h2 {
+  margin: 0 0 20px;
+
+  color: #ffffff;
+
+  font-size: clamp(38px, min(4.5vw, 7vh), 64px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+}
+
+.service-advantages-intro h2 span {
+  display: block;
+  color: #0bb4aa;
+}
+
+.service-advantages-intro > p {
+  max-width: 460px;
+  margin: 0 0 28px;
+
+  color: rgba(255, 255, 255, 0.8);
+
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.75;
+}
+
+/* ==================================================
+   SCIENTIFIC IMAGE
+================================================== */
+
+.service-advantages-image {
+  height: clamp(220px, 36vh, 400px);
+
+  background: #163e59;
+  border-radius: 24px;
+
+  overflow: hidden;
+}
+
+.service-advantages-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.6s ease;
+}
+
+.service-advantages-image:hover img {
+  transform: scale(1.04);
+}
+
+/* ==================================================
+   ADVANTAGES LIST
+================================================== */
+
+.service-advantages-list {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+}
+
+/* ==================================================
+   ADVANTAGE ITEM
+================================================== */
+
+.service-advantage-item {
+  padding: clamp(14px, 2vh, 22px) 0;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.service-advantage-item:first-child {
+  padding-top: 0;
+}
+
+.service-advantage-item:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+/* ==================================================
+   ADVANTAGE TYPOGRAPHY
+================================================== */
+
+.service-advantage-item h3 {
+  margin: 0 0 6px;
+
+  color: #ffffff;
+
+  font-size: clamp(18px, 1.7vw, 24px);
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.03em;
+}
+
+.service-advantage-item p {
+  max-width: 640px;
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* ==================================================
+   RESPONSIVE — SMALL DESKTOP
+================================================== */
+
+@media (max-width: 1200px) {
+  .service-advantages-grid {
+    gap: 40px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — COMPACT DESKTOP HEIGHT
+================================================== */
+
+@media (min-width: 901px) and (max-height: 800px) {
+  .service-advantages-section {
+    padding: 24px 0;
+  }
+
+  .service-advantages-grid {
+    gap: 40px;
+  }
+
+  .service-advantages-intro h2 {
+    margin-bottom: 16px;
+
+    font-size: clamp(34px, min(4vw, 6vh), 48px);
+  }
+
+  .service-advantages-intro > p {
+    margin-bottom: 20px;
+
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .service-advantages-image {
+    height: clamp(200px, 34vh, 300px);
+  }
+
+  .service-advantage-item {
+    padding: 12px 0;
+  }
+
+  .service-advantage-item h3 {
+    margin-bottom: 4px;
+
+    font-size: 19px;
+  }
+
+  .service-advantage-item p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — TABLET
+================================================== */
+
+@media (max-width: 900px) {
+  .service-advantages-section {
+    min-height: auto;
+    padding: 64px 0;
+  }
+
+  .service-advantages-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .service-advantages-intro h2 {
+    font-size: clamp(38px, 6vw, 54px);
+  }
+
+  .service-advantages-intro > p {
+    max-width: 600px;
+    margin-bottom: 24px;
+  }
+
+  .service-advantages-image {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .service-advantage-item {
+    padding: 20px 0;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+  .service-advantages-section {
+    padding: 48px 0;
+  }
+
+  .service-advantages-grid {
+    gap: 28px;
+  }
+
+  .service-advantages-intro h2 {
+    margin-bottom: 16px;
+
+    font-size: clamp(34px, 9vw, 44px);
+    line-height: 1.08;
+    letter-spacing: -0.05em;
+  }
+
+  .service-advantages-intro > p {
+    margin-bottom: 20px;
+
+    font-size: 14px;
+  }
+
+  .service-advantages-image {
+    aspect-ratio: 4 / 3;
+    border-radius: 20px;
+  }
+
+  .service-advantage-item {
+    padding: 18px 0;
+  }
+
+  .service-advantage-item h3 {
+    font-size: 19px;
+  }
+
+  .service-advantage-item p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+}
+
+/* ==================================================
+   ACCESSIBILITY
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-advantages-image img {
+    transition: none;
+  }
+
+  .service-advantages-image:hover img {
+    transform: none;
+  }
+}
+/* ==================================================
+   FLEXIBLE TESTING MODELS
+================================================== */
+
+.service-models-section {
+  --models-navbar-height: 80px;
+
+  box-sizing: border-box;
+  min-height: calc(100svh - var(--models-navbar-height));
+
+  display: flex;
+  align-items: center;
+
+  padding: clamp(24px, 4vh, 48px) 0;
+
+  background: #f5f7f8;
+
+  scroll-margin-top: var(--models-navbar-height);
+}
+
+/* ==================================================
+   SECTION LAYOUT
+================================================== */
+
+.service-models-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
+  align-items: center;
+  gap: clamp(40px, 5vw, 80px);
+}
+
+/* ==================================================
+   SECTION HEADING
+================================================== */
+
+.service-models-heading {
+  min-width: 0;
+}
+
+.service-models-heading h2 {
+  margin: 0 0 24px;
+
+  color: var(--primary);
+
+  font-size: clamp(38px, min(4.5vw, 7vh), 64px);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.065em;
+}
+
+.service-models-heading h2 span {
+  display: block;
+  color: #0bb4aa;
+}
+
+.service-models-heading p {
+  max-width: 480px;
+  margin: 0 0 16px;
+
+  color: var(--text, #475569);
+
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+.service-models-heading p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==================================================
+   TESTING MODELS GRID
+================================================== */
+
+.service-models-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+
+  min-width: 0;
+}
+
+/* ==================================================
+   MODEL CARD
+================================================== */
+
+.service-model-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: stretch;
+
+  min-height: clamp(230px, 31vh, 300px);
+
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+
+  overflow: hidden;
+
+  transition: border-color 0.3s ease;
+}
+
+.service-model-card:hover {
+  border-color: rgba(11, 180, 170, 0.5);
+}
+
+/* ==================================================
+   MODEL IMAGE
+================================================== */
+
+.service-model-image {
+  position: relative;
+
+  min-width: 0;
+  min-height: 100%;
+
+  background: #e2e8f0;
+
+  overflow: hidden;
+}
+
+.service-model-image img {
+  position: absolute;
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.6s ease;
+}
+
+.service-model-card:hover .service-model-image img {
+  transform: scale(1.05);
+}
+
+/* ==================================================
+   MODEL CONTENT
+================================================== */
+
+.service-model-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  min-width: 0;
+
+  padding: clamp(20px, 2.5vw, 32px);
+}
+
+.service-model-content h3 {
+  margin: 0 0 12px;
+
+  color: var(--primary);
+
+  font-size: clamp(22px, 2vw, 30px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+.service-model-content > p {
+  margin: 0 0 16px;
+
+  color: var(--text, #475569);
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* ==================================================
+   MODEL FEATURES
+================================================== */
+
+.service-model-features {
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.service-model-features li {
+  padding: 10px 0;
+
+  border-top: 1px solid #e2e8f0;
+
+  color: var(--primary);
+
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* ==================================================
+   MODEL LINK
+================================================== */
+
+.service-model-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding-top: 12px;
+
+  border-top: 1px solid #e2e8f0;
+
+  color: #087f79;
+
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+}
+
+.service-model-link span {
+  font-size: 20px;
+  line-height: 1;
+
+  transition: transform 0.25s ease;
+}
+
+.service-model-link:hover {
+  color: var(--primary);
+}
+
+.service-model-link:hover span {
+  transform: translateX(4px);
+}
+
+.service-model-link:focus-visible {
+  outline: 2px solid #0bb4aa;
+  outline-offset: 4px;
+}
+
+/* ==================================================
+   RESPONSIVE — SMALL DESKTOP
+================================================== */
+
+@media (max-width: 1200px) {
+  .service-models-layout {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
+    gap: 36px;
+  }
+
+  .service-model-card {
+    grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+  }
+
+  .service-model-content {
+    padding: 22px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — COMPACT DESKTOP HEIGHT
+================================================== */
+
+@media (min-width: 901px) and (max-height: 800px) {
+  .service-models-section {
+    padding: 24px 0;
+  }
+
+  .service-models-heading h2 {
+    margin-bottom: 18px;
+
+    font-size: clamp(34px, min(4vw, 6vh), 48px);
+  }
+
+  .service-models-heading p {
+    margin-bottom: 12px;
+
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .service-models-grid {
+    gap: 16px;
+  }
+
+  .service-model-card {
+    min-height: clamp(200px, 30vh, 240px);
+    border-radius: 20px;
+  }
+
+  .service-model-content {
+    padding: 18px 22px;
+  }
+
+  .service-model-content h3 {
+    margin-bottom: 8px;
+    font-size: 23px;
+  }
+
+  .service-model-content > p {
+    margin-bottom: 12px;
+
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .service-model-features li {
+    padding: 8px 0;
+    font-size: 12px;
+  }
+
+  .service-model-link {
+    padding-top: 8px;
+    font-size: 12px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — TABLET
+================================================== */
+
+@media (max-width: 900px) {
+  .service-models-section {
+    min-height: auto;
+    padding: 64px 0;
+  }
+
+  .service-models-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .service-models-heading {
+    max-width: 700px;
+  }
+
+  .service-models-heading h2 {
+    font-size: clamp(38px, 6vw, 54px);
+  }
+
+  .service-models-heading p {
+    max-width: 650px;
+  }
+
+  .service-model-card {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    min-height: 260px;
+  }
+
+  .service-model-content {
+    padding: 28px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+  .service-models-section {
+    padding: 48px 0;
+  }
+
+  .service-models-layout {
+    gap: 28px;
+  }
+
+  .service-models-heading h2 {
+    margin-bottom: 18px;
+
+    font-size: clamp(34px, 9vw, 44px);
+    line-height: 1.08;
+    letter-spacing: -0.05em;
+  }
+
+  .service-models-heading p {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .service-models-grid {
+    gap: 20px;
+  }
+
+  .service-model-card {
+    grid-template-columns: 1fr;
+
+    min-height: auto;
+
+    border-radius: 20px;
+  }
+
+  .service-model-image {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+
+  .service-model-content {
+    padding: 24px;
+  }
+
+  .service-model-content h3 {
+    font-size: 26px;
+  }
+
+  .service-model-content > p {
+    font-size: 14px;
+  }
+}
+
+/* ==================================================
+   ACCESSIBILITY
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-model-card,
+  .service-model-image img,
+  .service-model-link,
+  .service-model-link span {
+    transition: none;
+  }
+
+  .service-model-card:hover .service-model-image img,
+  .service-model-link:hover span {
+    transform: none;
+  }
+}
+/* ==================================================
+   FINAL SERVICE CTA
+================================================== */
+
+.service-final-cta {
+  position: relative;
+  isolation: isolate;
+
+  box-sizing: border-box;
+  padding: 60px 0;
+  margin: 60px 0;
+
+  background-color: var(--primary, #082d4b);
+  background-image: var(--service-cta-image, none);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+}
+
+/* ==================================================
+   BACKGROUND OVERLAY
+================================================== */
+
+.service-final-cta::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background: rgba(5, 40, 85, 0.78);
+}
+
+/* ==================================================
+   CTA CONTENT
+================================================== */
+
+.service-final-cta-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  max-width: 1100px;
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+/* ==================================================
+   CTA HEADING
+================================================== */
+
+.service-final-cta-content h2 {
+  max-width: 1000px;
+  margin: 0 0 24px;
+
+  color: #ffffff;
+
+  font-size: clamp(36px, 3.8vw, 56px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.055em;
+}
+
+/* ==================================================
+   CTA DESCRIPTION
+================================================== */
+
+.service-final-cta-content p {
+  max-width: 850px;
+  margin: 0 0 12px;
+
+  color: rgba(255, 255, 255, 0.95);
+
+  font-size: clamp(16px, 1.4vw, 20px);
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.service-final-cta-content p:last-of-type {
+  margin-bottom: 32px;
+}
+
+/* ==================================================
+   CTA BUTTON
+================================================== */
+
+.service-final-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  box-sizing: border-box;
+  min-width: 180px;
+  padding: 16px 36px;
+
+  background: #ffffff;
+  border: 1px solid #ffffff;
+  border-radius: 100px;
+
+  color: #005b96;
+
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.4;
+  text-transform: uppercase;
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.service-final-cta-btn:hover {
+  background: transparent;
+  color: #ffffff;
+}
+
+.service-final-cta-btn:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 5px;
+}
+
+/* ==================================================
+   RESPONSIVE — TABLET
+================================================== */
+
+@media (max-width: 900px) {
+  .service-final-cta {
+    padding: 56px 0;
+    margin: 48px 0;
+  }
+
+  .service-final-cta-content h2 {
+    max-width: 750px;
+    margin-bottom: 20px;
+
+    font-size: clamp(34px, 5vw, 48px);
+  }
+
+  .service-final-cta-content p {
+    max-width: 650px;
+
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .service-final-cta-content p:last-of-type {
+    margin-bottom: 28px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+  .service-final-cta {
+    padding: 48px 0;
+    margin: 40px 0;
+  }
+
+  .service-final-cta-content h2 {
+    margin-bottom: 18px;
+
+    font-size: clamp(30px, 8vw, 38px);
+    line-height: 1.12;
+    letter-spacing: -0.05em;
+  }
+
+  .service-final-cta-content p {
+    margin-bottom: 12px;
+
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  .service-final-cta-content p:last-of-type {
+    margin-bottom: 24px;
+  }
+
+  .service-final-cta-btn {
+    min-width: 160px;
+    padding: 14px 28px;
+
+    font-size: 13px;
+  }
+}
+
+/* ==================================================
+   ACCESSIBILITY
+================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .service-final-cta-btn {
+    transition: none;
+  }
+}

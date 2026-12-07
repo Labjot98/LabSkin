@@ -1,0 +1,1488 @@
+/* ==================================================
+   MICROBIOME TESTING — PAGE VARIABLES
+================================================== */
+
+.microbiome-page {
+  --microbiome-accent: #0bb4aa;
+  --microbiome-surface: #f5f7f8;
+  --microbiome-border: #dce4e8;
+  --microbiome-navbar-height: 88px;
+  --microbiome-section-height: calc(100svh - var(--microbiome-navbar-height));
+}
+
+/* ==================================================
+   VIEWPORT SECTION LAYOUT
+================================================== */
+
+.microbiome-platform-section,
+.microbiome-consortia-section,
+.microbiome-capabilities-section,
+.microbiome-assessment-section,
+.microbiome-case-section,
+.microbiome-applications-section {
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  min-height: var(--microbiome-section-height);
+
+  padding: clamp(24px, 4vh, 56px) 0;
+
+  scroll-margin-top: var(--microbiome-navbar-height);
+}
+
+.microbiome-page .service-hero {
+  min-height: var(--microbiome-section-height);
+}
+
+/* ==================================================
+   SHARED HEADINGS
+================================================== */
+
+.microbiome-section-heading {
+  max-width: 1000px;
+  margin: 0 auto clamp(24px, 4vh, 40px);
+
+  text-align: center;
+}
+
+.microbiome-section-heading h2,
+.microbiome-platform-content h2,
+.microbiome-capabilities-intro h2,
+.microbiome-case-heading h2 {
+  margin: 0 0 16px;
+
+  color: var(--primary, #082d4b);
+
+  font-size: clamp(36px, min(4.2vw, 6.5vh), 64px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+}
+
+.microbiome-section-heading h2 span,
+.microbiome-platform-content h2 span,
+.microbiome-capabilities-intro h2 span,
+.microbiome-case-heading h2 span {
+  color: var(--microbiome-accent);
+}
+
+.microbiome-section-heading > p {
+  max-width: 760px;
+  margin: 0 auto;
+
+  color: var(--text, #526574);
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ==================================================
+   TESTING PLATFORM
+================================================== */
+
+.microbiome-platform-section {
+  background: var(--microbiome-surface);
+}
+
+.microbiome-platform-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1.1fr);
+
+  align-items: stretch;
+
+  gap: clamp(32px, 5vw, 80px);
+}
+
+.microbiome-platform-image {
+  position: relative;
+
+  min-height: 360px;
+
+  background: var(--primary, #082d4b);
+
+  border-radius: 24px;
+
+  overflow: hidden;
+}
+
+.microbiome-platform-image img {
+  position: absolute;
+  inset: 0;
+
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+.microbiome-platform-content {
+  align-self: center;
+}
+
+.microbiome-platform-content h2 span {
+  display: block;
+}
+
+.microbiome-platform-content > p {
+  margin: 0 0 14px;
+
+  color: var(--text, #526574);
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.microbiome-platform-content .microbiome-lead {
+  margin-bottom: 16px;
+
+  color: var(--primary, #082d4b);
+
+  font-size: clamp(20px, 1.8vw, 26px);
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.035em;
+}
+
+/* Platform Statistics */
+
+.microbiome-platform-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  gap: clamp(16px, 2.5vh, 24px) 20px;
+
+  margin: clamp(18px, 3vh, 28px) 0;
+  padding: clamp(16px, 2.5vh, 24px) 0;
+
+  border-top: 1px solid var(--microbiome-border);
+  border-bottom: 1px solid var(--microbiome-border);
+}
+
+.microbiome-stat {
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+}
+
+.microbiome-stat strong {
+  color: var(--microbiome-accent);
+
+  font-size: clamp(34px, min(3.5vw, 5.5vh), 54px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.055em;
+}
+
+.microbiome-stat span {
+  max-width: 240px;
+
+  color: var(--primary, #082d4b);
+
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.microbiome-platform-content .microbiome-platform-note {
+  margin-bottom: 0;
+
+  font-size: 14px;
+}
+
+/* ==================================================
+   MICROBIAL CONSORTIA
+================================================== */
+
+.microbiome-consortia-section {
+  background: #ffffff;
+}
+
+.microbiome-consortia-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  max-width: 1200px;
+  margin: 0 auto;
+
+  gap: 24px;
+}
+
+.microbiome-consortium {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+
+  background: var(--microbiome-surface);
+
+  border: 1px solid #e2e8ec;
+  border-radius: 24px;
+
+  overflow: hidden;
+}
+
+.microbiome-consortium-image {
+  position: relative;
+
+  height: clamp(120px, 21vh, 220px);
+
+  background: var(--primary, #082d4b);
+
+  overflow: hidden;
+}
+
+.microbiome-consortium-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+.microbiome-consortium-content {
+  display: flex;
+  flex-direction: column;
+
+  flex: 1;
+
+  padding: clamp(20px, 3vh, 32px);
+}
+
+.microbiome-consortium-content h3 {
+  margin: 0 0 6px;
+
+  color: var(--primary, #082d4b);
+
+  font-size: clamp(32px, min(3.5vw, 5vh), 48px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.06em;
+}
+
+.microbiome-consortium-content > p {
+  margin: 0 0 12px;
+
+  color: var(--text, #526574);
+
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.microbiome-consortium-content .microbiome-consortium-lead {
+  margin-bottom: 12px;
+
+  color: #087f79;
+
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+
+.microbiome-consortium-content > p:last-child {
+  margin-top: auto;
+  margin-bottom: 0;
+}
+
+/* Species List */
+
+.microbiome-species-list {
+  margin: 4px 0 16px;
+  padding: 0;
+
+  list-style: none;
+
+  border-top: 1px solid var(--microbiome-border);
+}
+
+.microbiome-species-list li {
+  padding: clamp(8px, 1.3vh, 12px) 0;
+
+  color: var(--primary, #082d4b);
+
+  font-size: clamp(15px, 1.3vw, 18px);
+  font-weight: 600;
+  line-height: 1.4;
+
+  border-bottom: 1px solid var(--microbiome-border);
+}
+
+.microbiome-consortia-note {
+  max-width: 900px;
+  margin: 20px auto 0;
+
+  color: var(--text, #526574);
+
+  font-size: 13px;
+  line-height: 1.6;
+
+  text-align: center;
+}
+
+/* ==================================================
+   TESTING CAPABILITIES
+================================================== */
+
+.microbiome-capabilities-section {
+  background: var(--primary, #082d4b);
+}
+
+.microbiome-capabilities-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.9fr)
+    minmax(0, 1.1fr);
+
+  align-items: center;
+
+  gap: clamp(40px, 6vw, 90px);
+}
+
+.microbiome-capabilities-intro h2 {
+  color: #ffffff;
+}
+
+.microbiome-capabilities-intro h2 span {
+  display: block;
+}
+
+.microbiome-capabilities-intro > p {
+  margin: 0 0 24px;
+
+  color: rgba(255, 255, 255, 0.85);
+
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.microbiome-capabilities-intro img {
+  display: block;
+
+  width: 100%;
+  height: clamp(220px, 35vh, 400px);
+
+  background: #061e32;
+
+  border-radius: 24px;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+.microbiome-capabilities-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.microbiome-capabilities-list article {
+  padding: clamp(12px, 2vh, 20px) 0;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.microbiome-capabilities-list article:first-child {
+  padding-top: 0;
+}
+
+.microbiome-capabilities-list article:last-child {
+  padding-bottom: 0;
+
+  border-bottom: none;
+}
+
+.microbiome-capabilities-list h3 {
+  margin: 0 0 6px;
+
+  color: #ffffff;
+
+  font-size: clamp(20px, 1.8vw, 26px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+.microbiome-capabilities-list p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.8);
+
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* ==================================================
+   MICROBIOME FRIENDLY ASSESSMENT
+================================================== */
+
+.microbiome-assessment-section {
+  background: var(--microbiome-surface);
+}
+
+.microbiome-assessment-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.microbiome-assessment-step {
+  min-width: 0;
+
+  padding: clamp(18px, 3vh, 28px) clamp(20px, 2.5vw, 36px) 8px;
+
+  border-top: 2px solid var(--microbiome-accent);
+}
+
+.microbiome-assessment-step:first-child {
+  padding-left: 0;
+}
+
+.microbiome-assessment-step:last-child {
+  padding-right: 0;
+}
+
+.microbiome-assessment-step:not(:first-child) {
+  border-left: 1px solid var(--microbiome-border);
+}
+
+.microbiome-step-number {
+  display: block;
+
+  margin-bottom: clamp(14px, 2.5vh, 24px);
+
+  color: var(--microbiome-accent);
+
+  font-size: clamp(34px, min(3.5vw, 5vh), 52px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.06em;
+}
+
+.microbiome-assessment-step h3 {
+  margin: 0 0 12px;
+
+  color: var(--primary, #082d4b);
+
+  font-size: clamp(21px, 1.8vw, 27px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+}
+
+.microbiome-assessment-step p {
+  margin: 0;
+
+  color: var(--text, #526574);
+
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* Scientific Endpoints */
+
+.microbiome-assessment-endpoints {
+  box-sizing: border-box;
+
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.8fr)
+    minmax(0, 2fr);
+
+  align-items: center;
+
+  max-width: 1300px;
+
+  margin: clamp(24px, 4vh, 44px) auto 0;
+  padding: clamp(24px, 3vh, 36px);
+
+  gap: 28px;
+
+  background: #ffffff;
+
+  border: 1px solid #e2e8ec;
+  border-radius: 24px;
+}
+
+.microbiome-endpoints-heading h3 {
+  margin: 0 0 10px;
+
+  color: var(--primary, #082d4b);
+
+  font-size: clamp(24px, 2.3vw, 34px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+}
+
+.microbiome-endpoints-heading p {
+  margin: 0;
+
+  color: var(--text, #526574);
+
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.microbiome-endpoints-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.microbiome-endpoints-grid article {
+  padding: 6px 20px;
+
+  border-left: 1px solid var(--microbiome-border);
+}
+
+.microbiome-endpoints-grid article:last-child {
+  padding-right: 0;
+}
+
+.microbiome-endpoints-grid h4 {
+  margin: 0 0 10px;
+
+  color: var(--primary, #082d4b);
+
+  font-size: clamp(20px, 1.8vw, 28px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+}
+
+.microbiome-endpoints-grid p {
+  margin: 0;
+
+  color: var(--text, #526574);
+
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.microbiome-scientific-note {
+  max-width: 1000px;
+  margin: 20px auto 0;
+
+  color: var(--text, #526574);
+
+  font-size: 12px;
+  line-height: 1.65;
+
+  text-align: center;
+}
+
+/* ==================================================
+   CASE STUDY
+================================================== */
+
+.microbiome-case-section {
+  background: #ffffff;
+}
+
+.microbiome-case-heading {
+  max-width: 1100px;
+  margin-bottom: clamp(24px, 3.5vh, 36px);
+}
+
+.microbiome-case-heading h2 span {
+  display: block;
+}
+
+.microbiome-case-heading > p {
+  max-width: 760px;
+  margin: 0;
+
+  color: var(--text, #526574);
+
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.microbiome-case-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.15fr)
+    minmax(0, 0.85fr);
+
+  align-items: stretch;
+
+  gap: clamp(32px, 5vw, 80px);
+}
+
+.microbiome-case-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.microbiome-case-block {
+  padding: clamp(14px, 2.5vh, 24px) 0;
+
+  border-bottom: 1px solid var(--microbiome-border);
+}
+
+.microbiome-case-block:first-child {
+  padding-top: 0;
+}
+
+.microbiome-case-block:last-child {
+  padding-bottom: 0;
+
+  border-bottom: none;
+}
+
+.microbiome-case-block h3 {
+  margin: 0 0 10px;
+
+  color: var(--primary, #082d4b);
+
+  font-size: clamp(22px, 2vw, 30px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.microbiome-case-block p {
+  margin: 0 0 10px;
+
+  color: var(--text, #526574);
+
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.microbiome-case-block p:last-child {
+  margin-bottom: 0;
+}
+
+/* Study Summary */
+
+.microbiome-case-summary {
+  display: flex;
+  flex-direction: column;
+
+  padding: clamp(24px, 3vh, 36px);
+
+  background: var(--primary, #082d4b);
+
+  border-radius: 24px;
+}
+
+.microbiome-case-summary > h3 {
+  margin: 0 0 16px;
+
+  color: #ffffff;
+
+  font-size: clamp(26px, 2.5vw, 34px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.microbiome-case-summary dl {
+  margin: 0 0 20px;
+}
+
+.microbiome-case-summary dl > div {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 1fr);
+
+  align-items: start;
+
+  gap: 16px;
+  padding: clamp(9px, 1.5vh, 14px) 0;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.microbiome-case-summary dt {
+  color: rgba(255, 255, 255, 0.72);
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.microbiome-case-summary dd {
+  margin: 0;
+
+  color: #ffffff;
+
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+
+  text-align: right;
+}
+
+.microbiome-case-result {
+  margin-top: auto;
+}
+
+.microbiome-case-result p {
+  margin: 0 0 8px;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.microbiome-case-result strong {
+  display: block;
+
+  color: var(--microbiome-accent);
+
+  font-size: clamp(28px, 3vw, 42px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+}
+
+/* Case Study Footer */
+
+.microbiome-case-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+
+  margin-top: clamp(20px, 3vh, 32px);
+  padding-top: 20px;
+
+  border-top: 1px solid var(--microbiome-border);
+}
+
+.microbiome-case-footer p {
+  max-width: 720px;
+  margin: 0;
+
+  color: var(--text, #526574);
+
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.microbiome-case-footer .service-hero-primary-btn {
+  flex-shrink: 0;
+}
+
+/* ==================================================
+   APPLICATIONS
+================================================== */
+
+.microbiome-applications-section {
+  background: var(--microbiome-surface);
+}
+
+.microbiome-applications-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  max-width: 1250px;
+  margin: 0 auto;
+
+  column-gap: clamp(24px, 3vw, 44px);
+  row-gap: 0;
+}
+
+.microbiome-applications-grid article {
+  min-width: 0;
+
+  padding: clamp(24px, 4vh, 40px) 0;
+
+  border-top: 1px solid var(--microbiome-border);
+}
+
+.microbiome-applications-grid h3 {
+  margin: 0 0 14px;
+
+  color: var(--primary, #082d4b);
+
+  font-size: clamp(23px, 2.2vw, 32px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.04em;
+}
+
+.microbiome-applications-grid p {
+  max-width: 400px;
+  margin: 0;
+
+  color: var(--text, #526574);
+
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+/* ==================================================
+   RESPONSIVE — COMPACT DESKTOP
+================================================== */
+
+@media (min-width: 1001px) and (max-height: 850px) {
+  .microbiome-platform-section,
+  .microbiome-consortia-section,
+  .microbiome-capabilities-section,
+  .microbiome-assessment-section,
+  .microbiome-case-section,
+  .microbiome-applications-section {
+    padding: 24px 0;
+  }
+
+  .microbiome-section-heading {
+    margin-bottom: 24px;
+  }
+
+  .microbiome-section-heading h2,
+  .microbiome-platform-content h2,
+  .microbiome-capabilities-intro h2,
+  .microbiome-case-heading h2 {
+    margin-bottom: 12px;
+
+    font-size: clamp(34px, min(4vw, 6vh), 52px);
+  }
+
+  .microbiome-section-heading > p {
+    font-size: 14px;
+  }
+
+  /* Testing Platform */
+
+  .microbiome-platform-content > p {
+    margin-bottom: 10px;
+
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .microbiome-platform-content .microbiome-lead {
+    margin-bottom: 14px;
+
+    font-size: 20px;
+  }
+
+  .microbiome-platform-stats {
+    gap: 14px 20px;
+
+    margin: 18px 0;
+    padding: 16px 0;
+  }
+
+  .microbiome-stat strong {
+    font-size: 38px;
+  }
+
+  .microbiome-stat span {
+    font-size: 12px;
+  }
+
+  /* Microbial Consortia */
+
+  .microbiome-consortium-image {
+    height: clamp(110px, 18vh, 160px);
+  }
+
+  .microbiome-consortium-content {
+    padding: 20px 24px;
+  }
+
+  .microbiome-consortium-content h3 {
+    font-size: 34px;
+  }
+
+  .microbiome-consortium-content > p {
+    margin-bottom: 10px;
+
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .microbiome-consortium-content .microbiome-consortium-lead {
+    margin-bottom: 10px;
+
+    font-size: 16px;
+  }
+
+  .microbiome-species-list {
+    margin-bottom: 12px;
+  }
+
+  .microbiome-species-list li {
+    padding: 8px 0;
+
+    font-size: 15px;
+  }
+
+  .microbiome-consortia-note {
+    margin-top: 16px;
+
+    font-size: 12px;
+  }
+
+  /* Testing Capabilities */
+
+  .microbiome-capabilities-intro img {
+    height: clamp(200px, 32vh, 300px);
+  }
+
+  .microbiome-capabilities-list article {
+    padding: 12px 0;
+  }
+
+  .microbiome-capabilities-list h3 {
+    margin-bottom: 5px;
+
+    font-size: 21px;
+  }
+
+  .microbiome-capabilities-list p {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  /* Assessment */
+
+  .microbiome-assessment-step {
+    padding-top: 18px;
+  }
+
+  .microbiome-step-number {
+    margin-bottom: 16px;
+
+    font-size: 38px;
+  }
+
+  .microbiome-assessment-step h3 {
+    font-size: 22px;
+  }
+
+  .microbiome-assessment-step p {
+    font-size: 13px;
+  }
+
+  .microbiome-assessment-endpoints {
+    margin-top: 28px;
+    padding: 24px;
+  }
+
+  .microbiome-scientific-note {
+    margin-top: 16px;
+  }
+
+  /* Case Study */
+
+  .microbiome-case-heading {
+    margin-bottom: 20px;
+  }
+
+  .microbiome-case-block {
+    padding: 12px 0;
+  }
+
+  .microbiome-case-block h3 {
+    margin-bottom: 8px;
+
+    font-size: 23px;
+  }
+
+  .microbiome-case-block p {
+    margin-bottom: 8px;
+
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .microbiome-case-summary {
+    padding: 24px;
+  }
+
+  .microbiome-case-summary > h3 {
+    margin-bottom: 12px;
+
+    font-size: 28px;
+  }
+
+  .microbiome-case-summary dl {
+    margin-bottom: 16px;
+  }
+
+  .microbiome-case-summary dl > div {
+    padding: 9px 0;
+  }
+
+  .microbiome-case-summary dt,
+  .microbiome-case-summary dd {
+    font-size: 12px;
+  }
+
+  .microbiome-case-result strong {
+    font-size: 34px;
+  }
+
+  .microbiome-case-footer {
+    margin-top: 20px;
+    padding-top: 16px;
+  }
+
+  /* Applications */
+
+  .microbiome-applications-grid article {
+    padding: 24px 0;
+  }
+
+  .microbiome-applications-grid h3 {
+    font-size: 26px;
+  }
+
+  .microbiome-applications-grid p {
+    font-size: 14px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — TABLET
+================================================== */
+
+@media (max-width: 1000px) {
+  .microbiome-platform-section,
+  .microbiome-consortia-section,
+  .microbiome-capabilities-section,
+  .microbiome-assessment-section,
+  .microbiome-case-section,
+  .microbiome-applications-section {
+    min-height: auto;
+    padding: 64px 0;
+  }
+
+  .microbiome-section-heading h2,
+  .microbiome-platform-content h2,
+  .microbiome-capabilities-intro h2,
+  .microbiome-case-heading h2 {
+    font-size: clamp(38px, 5.5vw, 56px);
+  }
+
+  .microbiome-platform-grid,
+  .microbiome-capabilities-grid,
+  .microbiome-case-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 32px;
+  }
+
+  .microbiome-platform-image {
+    min-height: 0;
+
+    aspect-ratio: 16 / 9;
+  }
+
+  .microbiome-platform-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .microbiome-stat strong {
+    font-size: clamp(32px, 4.5vw, 46px);
+  }
+
+  .microbiome-consortia-grid {
+    gap: 20px;
+  }
+
+  .microbiome-consortium-image {
+    height: 180px;
+  }
+
+  .microbiome-consortium-content {
+    padding: 28px;
+  }
+
+  .microbiome-capabilities-intro img {
+    height: auto;
+
+    aspect-ratio: 16 / 9;
+  }
+
+  .microbiome-capabilities-list article {
+    padding: 20px 0;
+  }
+
+  .microbiome-assessment-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    row-gap: 28px;
+  }
+
+  .microbiome-assessment-step {
+    padding: 24px;
+  }
+
+  .microbiome-assessment-step:first-child,
+  .microbiome-assessment-step:nth-child(3) {
+    padding-left: 0;
+
+    border-left: none;
+  }
+
+  .microbiome-assessment-step:nth-child(2),
+  .microbiome-assessment-step:last-child {
+    padding-right: 0;
+  }
+
+  .microbiome-assessment-endpoints {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 24px;
+  }
+
+  .microbiome-endpoints-grid article:first-child {
+    padding-left: 0;
+
+    border-left: none;
+  }
+
+  .microbiome-case-summary {
+    padding: 32px;
+  }
+
+  .microbiome-applications-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    column-gap: 32px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — SMALL TABLET
+================================================== */
+
+@media (max-width: 760px) {
+  .microbiome-consortia-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .microbiome-consortium-image {
+    height: 220px;
+  }
+
+  .microbiome-platform-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .microbiome-case-footer {
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 20px;
+  }
+}
+
+/* ==================================================
+   RESPONSIVE — MOBILE
+================================================== */
+
+@media (max-width: 600px) {
+  .microbiome-platform-section,
+  .microbiome-consortia-section,
+  .microbiome-capabilities-section,
+  .microbiome-assessment-section,
+  .microbiome-case-section,
+  .microbiome-applications-section {
+    padding: 48px 0;
+  }
+
+  .microbiome-page .service-hero {
+    min-height: max(560px, var(--microbiome-section-height));
+  }
+
+  .microbiome-section-heading {
+    margin-bottom: 28px;
+
+    text-align: left;
+  }
+
+  .microbiome-section-heading h2,
+  .microbiome-platform-content h2,
+  .microbiome-capabilities-intro h2,
+  .microbiome-case-heading h2 {
+    margin-bottom: 16px;
+
+    font-size: clamp(34px, 8.5vw, 46px);
+    line-height: 1.08;
+    letter-spacing: -0.055em;
+  }
+
+  .microbiome-section-heading h2 span {
+    display: block;
+  }
+
+  .microbiome-section-heading > p,
+  .microbiome-case-heading > p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* Testing Platform */
+
+  .microbiome-platform-grid {
+    gap: 28px;
+  }
+
+  .microbiome-platform-image {
+    aspect-ratio: 4 / 3;
+
+    border-radius: 20px;
+  }
+
+  .microbiome-platform-content .microbiome-lead {
+    font-size: 21px;
+  }
+
+  .microbiome-platform-content > p {
+    font-size: 14px;
+  }
+
+  .microbiome-platform-stats {
+    gap: 24px 16px;
+
+    margin: 24px 0;
+    padding: 24px 0;
+  }
+
+  .microbiome-stat strong {
+    font-size: clamp(36px, 9vw, 46px);
+  }
+
+  .microbiome-stat span {
+    font-size: 12px;
+  }
+
+  /* Microbial Consortia */
+
+  .microbiome-consortia-grid {
+    gap: 20px;
+  }
+
+  .microbiome-consortium {
+    border-radius: 20px;
+  }
+
+  .microbiome-consortium-image {
+    height: auto;
+
+    aspect-ratio: 16 / 10;
+  }
+
+  .microbiome-consortium-content {
+    padding: 24px;
+  }
+
+  .microbiome-consortium-content h3 {
+    font-size: 38px;
+  }
+
+  .microbiome-consortium-content > p {
+    font-size: 14px;
+  }
+
+  .microbiome-species-list li {
+    padding: 12px 0;
+
+    font-size: 16px;
+  }
+
+  .microbiome-consortia-note {
+    margin-top: 24px;
+
+    text-align: left;
+  }
+
+  /* Testing Capabilities */
+
+  .microbiome-capabilities-grid {
+    gap: 28px;
+  }
+
+  .microbiome-capabilities-intro > p {
+    margin-bottom: 24px;
+
+    font-size: 15px;
+  }
+
+  .microbiome-capabilities-intro img {
+    aspect-ratio: 4 / 3;
+
+    border-radius: 20px;
+  }
+
+  .microbiome-capabilities-list article {
+    padding: 18px 0;
+  }
+
+  .microbiome-capabilities-list h3 {
+    font-size: 22px;
+  }
+
+  .microbiome-capabilities-list p {
+    font-size: 14px;
+  }
+
+  /* Assessment Process */
+
+  .microbiome-assessment-grid {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 0;
+  }
+
+  .microbiome-assessment-step,
+  .microbiome-assessment-step:first-child,
+  .microbiome-assessment-step:nth-child(2),
+  .microbiome-assessment-step:nth-child(3),
+  .microbiome-assessment-step:last-child {
+    display: grid;
+    grid-template-columns: 52px minmax(0, 1fr);
+
+    align-items: start;
+
+    gap: 8px 16px;
+    padding: 24px 0;
+
+    border-left: none;
+    border-top: 1px solid var(--microbiome-border);
+  }
+
+  .microbiome-step-number {
+    grid-row: 1 / 3;
+
+    margin: 0;
+
+    font-size: 38px;
+  }
+
+  .microbiome-assessment-step h3 {
+    margin: 0;
+
+    font-size: 22px;
+  }
+
+  .microbiome-assessment-step p {
+    grid-column: 2;
+  }
+
+  .microbiome-assessment-endpoints {
+    margin-top: 24px;
+    padding: 24px;
+
+    border-radius: 20px;
+  }
+
+  .microbiome-endpoints-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .microbiome-endpoints-grid article,
+  .microbiome-endpoints-grid article:first-child,
+  .microbiome-endpoints-grid article:last-child {
+    padding: 18px 0;
+
+    border-left: none;
+    border-top: 1px solid var(--microbiome-border);
+  }
+
+  .microbiome-endpoints-grid article:last-child {
+    padding-bottom: 0;
+  }
+
+  .microbiome-endpoints-grid h4 {
+    font-size: 24px;
+  }
+
+  .microbiome-scientific-note {
+    text-align: left;
+  }
+
+  /* Case Study */
+
+  .microbiome-case-heading {
+    margin-bottom: 28px;
+  }
+
+  .microbiome-case-grid {
+    gap: 28px;
+  }
+
+  .microbiome-case-block {
+    padding: 20px 0;
+  }
+
+  .microbiome-case-block h3 {
+    font-size: 26px;
+  }
+
+  .microbiome-case-block p {
+    font-size: 14px;
+  }
+
+  .microbiome-case-summary {
+    padding: 24px;
+
+    border-radius: 20px;
+  }
+
+  .microbiome-case-summary > h3 {
+    font-size: 28px;
+  }
+
+  .microbiome-case-summary dl > div {
+    gap: 12px;
+    padding: 14px 0;
+  }
+
+  .microbiome-case-summary dt,
+  .microbiome-case-summary dd {
+    font-size: 12px;
+  }
+
+  .microbiome-case-result strong {
+    font-size: 34px;
+  }
+
+  .microbiome-case-footer {
+    margin-top: 28px;
+    padding-top: 24px;
+  }
+
+  /* Applications */
+
+  .microbiome-applications-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .microbiome-applications-grid article {
+    padding: 24px 0;
+  }
+
+  .microbiome-applications-grid article:last-child {
+    padding-bottom: 0;
+  }
+
+  .microbiome-applications-grid h3 {
+    font-size: 24px;
+  }
+
+  .microbiome-applications-grid p {
+    font-size: 14px;
+  }
+}

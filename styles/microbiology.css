@@ -1,0 +1,1332 @@
+/* =========================================
+   MICROBIOLOGY PAGE
+========================================= */
+
+.microbiology-page {
+  --micro-accent: #0bb4aa;
+  --micro-primary: var(--primary, #082d4b);
+  --micro-text: var(--text, #526574);
+  --micro-surface: #f5f7f8;
+  --micro-border: #dce4e8;
+  --micro-radius: 24px;
+}
+
+.microbiology-page *,
+.microbiology-page *::before,
+.microbiology-page *::after {
+  box-sizing: border-box;
+}
+
+.microbiology-section {
+  padding: 72px 0;
+  scroll-margin-top: 88px;
+}
+
+/* =========================================
+   SHARED PAGE-SPECIFIC TYPOGRAPHY
+========================================= */
+
+.microbiology-section-heading {
+  max-width: 1000px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.microbiology-section-heading h2,
+.microbiology-panel-content h2,
+.microbiology-report-intro h2 {
+  margin: 0 0 22px;
+  color: var(--micro-primary);
+  font-size: clamp(38px, 4.2vw, 64px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+}
+
+.microbiology-section-heading h2 span,
+.microbiology-panel-content h2 span,
+.microbiology-report-intro h2 span {
+  display: block;
+  color: var(--micro-accent);
+}
+
+.microbiology-section-heading > p {
+  max-width: 760px;
+  margin: 0 auto;
+  color: var(--micro-text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.microbiology-page .microbiology-lead {
+  margin: 0 0 20px;
+  color: var(--micro-primary);
+  font-size: clamp(18px, 1.6vw, 23px);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: -0.025em;
+}
+
+/* =========================================
+   BUTTONS AND LINKS
+========================================= */
+
+.microbiology-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: fit-content;
+  min-height: 52px;
+  padding: 14px 26px;
+  border: 1px solid var(--micro-primary);
+  border-radius: 999px;
+  background: var(--micro-primary);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.4;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.microbiology-primary-btn:hover {
+  background: transparent;
+  color: var(--micro-primary);
+}
+
+.microbiology-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--micro-primary);
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.microbiology-link span,
+.microbiology-primary-btn span {
+  font-size: 20px;
+  transition: transform 0.25s ease;
+}
+
+.microbiology-link:hover {
+  color: var(--micro-accent);
+}
+
+.microbiology-link:hover span,
+.microbiology-primary-btn:hover span {
+  transform: translateX(4px);
+}
+
+.microbiology-primary-btn:focus-visible,
+.microbiology-link:focus-visible {
+  outline: 2px solid var(--micro-accent);
+  outline-offset: 5px;
+}
+
+/* =========================================
+   ANTIMICROBIAL EFFICACY TESTING
+========================================= */
+
+.microbiology-methods-section {
+  display: flex;
+  align-items: center;
+  min-height: calc(100svh - 88px);
+  background: var(--micro-surface);
+}
+
+.microbiology-methods-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.microbiology-method-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--micro-border);
+  border-radius: var(--micro-radius);
+  background: #fff;
+}
+
+.microbiology-method-image {
+  height: clamp(180px, 27vh, 290px);
+  overflow: hidden;
+}
+
+.microbiology-method-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.microbiology-method-card:hover img {
+  transform: scale(1.035);
+}
+
+.microbiology-method-content {
+  flex: 1;
+  padding: clamp(24px, 2.5vw, 36px);
+}
+
+.microbiology-method-content h3 {
+  margin: 0 0 16px;
+  color: var(--micro-primary);
+  font-size: clamp(24px, 2.2vw, 32px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.microbiology-method-content h3 span {
+  color: var(--micro-accent);
+}
+
+.microbiology-method-content p {
+  margin: 0 0 12px;
+  color: var(--micro-text);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.microbiology-method-content p:last-child {
+  margin-bottom: 0;
+}
+
+.microbiology-methods-note {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  max-width: 1200px;
+  margin: 28px auto 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--micro-border);
+}
+
+.microbiology-methods-note p {
+  max-width: 760px;
+  margin: 0;
+  color: var(--micro-text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.microbiology-methods-note .microbiology-link {
+  flex-shrink: 0;
+}
+
+/* =========================================
+   EFFICACY PANELS
+========================================= */
+
+.microbiology-panel-section {
+  display: flex;
+  align-items: center;
+  min-height: calc(100svh - 88px);
+  background: #fff;
+}
+
+.microbiology-panel-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: stretch;
+  gap: clamp(36px, 5vw, 80px);
+}
+
+.microbiology-panel-image {
+  position: relative;
+  min-height: 500px;
+  overflow: hidden;
+  border-radius: var(--micro-radius);
+  background: var(--micro-surface);
+}
+
+.microbiology-panel-image img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.microbiology-panel-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.microbiology-panel-content h2 {
+  font-size: clamp(36px, 3.8vw, 58px);
+}
+
+.microbiology-panel-content > p {
+  margin: 0 0 14px;
+  color: var(--micro-text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.microbiology-panel-endpoints {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 12px 0 24px;
+  padding: 20px 0;
+  border-top: 1px solid var(--micro-border);
+  border-bottom: 1px solid var(--micro-border);
+}
+
+.microbiology-panel-endpoints > div {
+  padding: 0 18px;
+  border-right: 1px solid var(--micro-border);
+}
+
+.microbiology-panel-endpoints > div:first-child {
+  padding-left: 0;
+}
+
+.microbiology-panel-endpoints > div:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.microbiology-panel-endpoints h3 {
+  margin: 0 0 10px;
+  color: var(--micro-primary);
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+}
+
+.microbiology-panel-endpoints p {
+  margin: 0;
+  color: var(--micro-text);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.microbiology-panel-control {
+  margin-bottom: 26px;
+  padding: 20px 24px;
+  border-left: 3px solid var(--micro-accent);
+  border-radius: 0 12px 12px 0;
+  background: var(--micro-surface);
+}
+
+.microbiology-panel-control > span {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--micro-text);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.microbiology-panel-control strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--micro-primary);
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.microbiology-panel-control p {
+  margin: 0;
+  color: var(--micro-text);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   DARK PANEL VARIANT
+========================================= */
+
+.microbiology-panel-dark {
+  background: var(--micro-primary);
+}
+
+.microbiology-panel-dark .microbiology-panel-grid {
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+}
+
+.microbiology-panel-dark .microbiology-panel-content h2,
+.microbiology-panel-dark .microbiology-panel-content .microbiology-lead,
+.microbiology-panel-dark .microbiology-panel-endpoints h3,
+.microbiology-panel-dark .microbiology-panel-control strong {
+  color: #fff;
+}
+
+.microbiology-panel-dark
+  .microbiology-panel-content
+  > p:not(.microbiology-lead),
+.microbiology-panel-dark .microbiology-panel-endpoints p,
+.microbiology-panel-dark .microbiology-panel-control p,
+.microbiology-panel-dark .microbiology-panel-control > span {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.microbiology-panel-dark .microbiology-panel-endpoints,
+.microbiology-panel-dark .microbiology-panel-endpoints > div {
+  border-color: rgba(255, 255, 255, 0.18);
+}
+
+.microbiology-panel-dark .microbiology-panel-control {
+  background: rgba(255, 255, 255, 0.07);
+  border-left-color: var(--micro-accent);
+}
+
+.microbiology-panel-dark .microbiology-primary-btn {
+  border-color: #fff;
+  background: #fff;
+  color: var(--micro-primary);
+}
+
+.microbiology-panel-dark .microbiology-primary-btn:hover {
+  background: transparent;
+  color: #fff;
+}
+
+/* =========================================
+   SCIENTIFIC ENDPOINTS
+========================================= */
+
+.microbiology-endpoints-section {
+  display: flex;
+  align-items: center;
+  min-height: calc(100svh - 88px);
+  background: #fff;
+}
+
+.microbiology-endpoints-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.microbiology-endpoint-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--micro-border);
+  border-radius: var(--micro-radius);
+  background: var(--micro-surface);
+}
+
+.microbiology-endpoint-title {
+  display: flex;
+  align-items: center;
+  min-height: 120px;
+  padding: 30px;
+  background: var(--micro-primary);
+}
+
+.microbiology-endpoint-title h3 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(25px, 2.5vw, 36px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+}
+
+.microbiology-endpoint-content {
+  flex: 1;
+  padding: 30px;
+}
+
+.microbiology-method-name {
+  display: block;
+  min-height: 44px;
+  margin-bottom: 16px;
+  color: var(--micro-primary);
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.microbiology-endpoint-content > p {
+  margin: 0 0 24px;
+  color: var(--micro-text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.microbiology-endpoint-content h4 {
+  margin: 0 0 14px;
+  padding-top: 20px;
+  border-top: 1px solid var(--micro-border);
+  color: var(--micro-primary);
+  font-size: 15px;
+  font-weight: 800;
+}
+
+/* =========================================
+   SHARED LIST STYLING
+========================================= */
+
+.microbiology-endpoint-content ul,
+.microbiology-application-content ul,
+.microbiology-benefit ul,
+.microbiology-claim-group ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.microbiology-endpoint-content li,
+.microbiology-application-content li,
+.microbiology-benefit li,
+.microbiology-claim-group li {
+  position: relative;
+  padding-left: 17px;
+  color: var(--micro-text);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.microbiology-endpoint-content li::before,
+.microbiology-application-content li::before,
+.microbiology-benefit li::before,
+.microbiology-claim-group li::before {
+  position: absolute;
+  top: 9px;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--micro-accent);
+  content: "";
+}
+
+/* =========================================
+   PRODUCT APPLICATIONS
+========================================= */
+
+.microbiology-applications-section {
+  display: flex;
+  align-items: center;
+  min-height: calc(100svh - 88px);
+  background: var(--micro-surface);
+}
+
+.microbiology-applications-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.microbiology-application-card {
+  display: grid;
+  grid-template-columns: minmax(0, 0.75fr) minmax(0, 1fr);
+  overflow: hidden;
+  border: 1px solid var(--micro-border);
+  border-radius: var(--micro-radius);
+  background: #fff;
+}
+
+.microbiology-application-image {
+  position: relative;
+  min-height: 360px;
+  overflow: hidden;
+}
+
+.microbiology-application-image img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.microbiology-application-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(24px, 2.5vw, 34px);
+}
+
+.microbiology-application-content h3 {
+  margin: 0 0 24px;
+  color: var(--micro-primary);
+  font-size: clamp(23px, 2vw, 30px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.microbiology-application-content ul {
+  gap: 9px;
+}
+
+.microbiology-application-content li {
+  font-size: 13px;
+}
+
+/* =========================================
+   SCIENTIFIC REPORTING
+========================================= */
+
+.microbiology-report-section {
+  display: flex;
+  align-items: center;
+  min-height: calc(100svh - 88px);
+  background: #fff;
+}
+
+.microbiology-report-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(40px, 6vw, 90px);
+}
+
+.microbiology-report-intro > p {
+  margin: 0 0 18px;
+  color: var(--micro-text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.microbiology-report-image {
+  height: clamp(200px, 31vh, 340px);
+  margin-top: 26px;
+  overflow: hidden;
+  border-radius: var(--micro-radius);
+}
+
+.microbiology-report-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.microbiology-report-deliverables {
+  padding: clamp(28px, 3vw, 44px);
+  border: 1px solid var(--micro-border);
+  border-radius: var(--micro-radius);
+  background: var(--micro-surface);
+}
+
+.microbiology-report-deliverables > h3 {
+  margin: 0 0 12px;
+  color: var(--micro-primary);
+  font-size: clamp(28px, 2.5vw, 36px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+.microbiology-deliverable {
+  padding: 20px 0;
+  border-bottom: 1px solid var(--micro-border);
+}
+
+.microbiology-deliverable:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.microbiology-deliverable h4 {
+  margin: 0 0 7px;
+  color: var(--micro-primary);
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: -0.025em;
+}
+
+.microbiology-deliverable p {
+  margin: 0;
+  color: var(--micro-text);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   BUSINESS BENEFITS
+========================================= */
+
+.microbiology-benefits-section {
+  background: var(--micro-primary);
+}
+
+.microbiology-benefits-section .microbiology-section-heading h2 {
+  color: #fff;
+}
+
+.microbiology-benefits-section .microbiology-section-heading p {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.microbiology-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.microbiology-benefit {
+  padding: 8px clamp(20px, 2.5vw, 36px);
+  border-right: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.microbiology-benefit:first-child {
+  padding-left: 0;
+}
+
+.microbiology-benefit:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.microbiology-benefit h3 {
+  margin: 0 0 22px;
+  color: #fff;
+  font-size: clamp(21px, 1.9vw, 28px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+.microbiology-benefit li {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* =========================================
+   COSMETIC CLAIMS
+========================================= */
+
+.microbiology-claims-section {
+  background: var(--micro-surface);
+}
+
+.microbiology-claims-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.microbiology-claim-group {
+  padding: clamp(28px, 3vw, 44px);
+  border: 1px solid var(--micro-border);
+  border-radius: var(--micro-radius);
+  background: #fff;
+}
+
+.microbiology-claim-group h3 {
+  margin: 0 0 24px;
+  color: var(--micro-primary);
+  font-size: clamp(26px, 2.5vw, 36px);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
+
+.microbiology-claim-group ul {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 24px;
+}
+
+.microbiology-claim-group li {
+  padding-top: 14px;
+  padding-bottom: 14px;
+  border-top: 1px solid var(--micro-border);
+}
+
+.microbiology-claim-group li::before {
+  top: 23px;
+}
+
+.microbiology-claims-disclaimer {
+  max-width: 1200px;
+  margin: 26px auto 0;
+  padding-left: 20px;
+  border-left: 2px solid var(--micro-accent);
+  color: var(--micro-text);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   RELATED SERVICES
+========================================= */
+
+.microbiology-related-section {
+  padding: 56px 0 0;
+  background: #fff;
+}
+
+.microbiology-related-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 40px;
+  padding: 36px 40px;
+  border: 1px solid var(--micro-border);
+  border-radius: var(--micro-radius);
+  background: var(--micro-surface);
+}
+
+.microbiology-related-grid h2 {
+  margin: 0 0 12px;
+  color: var(--micro-primary);
+  font-size: clamp(26px, 2.6vw, 38px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.microbiology-related-grid p {
+  max-width: 780px;
+  margin: 0;
+  color: var(--micro-text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   COMPACT DESKTOP SCREENS
+========================================= */
+
+@media (min-width: 1001px) and (max-height: 850px) {
+  .microbiology-section {
+    padding: 40px 0;
+  }
+
+  .microbiology-section-heading {
+    margin-bottom: 28px;
+  }
+
+  .microbiology-section-heading h2,
+  .microbiology-panel-content h2,
+  .microbiology-report-intro h2 {
+    margin-bottom: 16px;
+    font-size: clamp(36px, 3.6vw, 52px);
+  }
+
+  .microbiology-method-image {
+    height: clamp(160px, 24vh, 240px);
+  }
+
+  .microbiology-method-content {
+    padding: 24px;
+  }
+
+  .microbiology-panel-image {
+    min-height: 460px;
+  }
+
+  .microbiology-panel-content > p {
+    margin-bottom: 10px;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .microbiology-page .microbiology-lead {
+    margin-bottom: 14px;
+    font-size: 18px;
+  }
+
+  .microbiology-panel-endpoints {
+    margin: 10px 0 18px;
+    padding: 16px 0;
+  }
+
+  .microbiology-panel-endpoints h3 {
+    font-size: 16px;
+  }
+
+  .microbiology-panel-endpoints p {
+    font-size: 12px;
+  }
+
+  .microbiology-panel-control {
+    margin-bottom: 20px;
+    padding: 14px 20px;
+  }
+
+  .microbiology-panel-control strong {
+    font-size: 18px;
+  }
+
+  .microbiology-endpoint-title {
+    min-height: 95px;
+    padding: 24px;
+  }
+
+  .microbiology-endpoint-content {
+    padding: 24px;
+  }
+
+  .microbiology-report-deliverables {
+    padding: 28px;
+  }
+
+  .microbiology-deliverable {
+    padding: 15px 0;
+  }
+
+  .microbiology-report-image {
+    height: clamp(180px, 27vh, 280px);
+  }
+}
+
+/* =========================================
+   SMALL DESKTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .microbiology-application-card {
+    grid-template-columns: 1fr;
+  }
+
+  .microbiology-application-image {
+    min-height: 0;
+    aspect-ratio: 16 / 7;
+  }
+
+  .microbiology-application-content {
+    padding: 26px;
+  }
+
+  .microbiology-application-content ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 20px;
+  }
+
+  .microbiology-methods-note {
+    gap: 24px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .microbiology-section {
+    min-height: auto;
+    padding: 64px 0;
+  }
+
+  .microbiology-section-heading {
+    margin-bottom: 36px;
+  }
+
+  .microbiology-section-heading h2,
+  .microbiology-panel-content h2,
+  .microbiology-report-intro h2 {
+    font-size: clamp(36px, 5.5vw, 54px);
+  }
+
+  .microbiology-panel-grid,
+  .microbiology-panel-dark .microbiology-panel-grid,
+  .microbiology-report-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .microbiology-panel-image {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+
+  .microbiology-panel-dark .microbiology-panel-image {
+    grid-row: 1;
+  }
+
+  .microbiology-panel-content {
+    max-width: 850px;
+  }
+
+  .microbiology-panel-content > p {
+    font-size: 15px;
+  }
+
+  .microbiology-panel-endpoints {
+    margin: 16px 0 24px;
+  }
+
+  .microbiology-panel-endpoints h3 {
+    font-size: 19px;
+  }
+
+  .microbiology-panel-endpoints p {
+    font-size: 14px;
+  }
+
+  .microbiology-methods-note {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .microbiology-endpoints-grid {
+    gap: 16px;
+  }
+
+  .microbiology-endpoint-title {
+    min-height: 100px;
+    padding: 22px;
+  }
+
+  .microbiology-endpoint-title h3 {
+    font-size: 25px;
+  }
+
+  .microbiology-endpoint-content {
+    padding: 22px;
+  }
+
+  .microbiology-method-name {
+    min-height: 60px;
+  }
+
+  .microbiology-report-image {
+    height: auto;
+    aspect-ratio: 16 / 7;
+  }
+
+  .microbiology-benefits-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .microbiology-benefit {
+    padding: 26px;
+  }
+
+  .microbiology-benefit:nth-child(odd) {
+    padding-left: 0;
+  }
+
+  .microbiology-benefit:nth-child(even) {
+    padding-right: 0;
+    border-right: 0;
+  }
+
+  .microbiology-benefit:nth-child(-n + 2) {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .microbiology-claim-group ul {
+    grid-template-columns: 1fr;
+  }
+
+  .microbiology-related-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 30px;
+  }
+}
+
+/* =========================================
+   SMALL TABLET
+========================================= */
+
+@media (max-width: 760px) {
+  .microbiology-methods-grid,
+  .microbiology-applications-grid,
+  .microbiology-endpoints-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .microbiology-method-image {
+    height: auto;
+    aspect-ratio: 16 / 8;
+  }
+
+  .microbiology-endpoint-title {
+    min-height: auto;
+    padding: 24px;
+  }
+
+  .microbiology-method-name {
+    min-height: 0;
+  }
+
+  .microbiology-endpoint-content {
+    padding: 24px;
+  }
+
+  .microbiology-application-image {
+    aspect-ratio: 16 / 8;
+  }
+
+  .microbiology-claims-grid {
+    gap: 20px;
+  }
+
+  .microbiology-claim-group {
+    padding: 24px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .microbiology-section {
+    padding: 48px 0;
+    scroll-margin-top: 80px;
+  }
+
+  .microbiology-section-heading {
+    margin-bottom: 28px;
+  }
+
+  .microbiology-section-heading h2,
+  .microbiology-panel-content h2,
+  .microbiology-report-intro h2 {
+    margin-bottom: 18px;
+    font-size: clamp(34px, 8.5vw, 46px);
+    line-height: 1.08;
+    letter-spacing: -0.055em;
+  }
+
+  .microbiology-section-heading > p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .microbiology-page .microbiology-lead {
+    margin-bottom: 16px;
+    font-size: 19px;
+  }
+
+  .microbiology-primary-btn {
+    width: 100%;
+    min-height: 50px;
+    padding: 14px 20px;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .microbiology-method-card,
+  .microbiology-panel-image,
+  .microbiology-endpoint-card,
+  .microbiology-application-card,
+  .microbiology-report-image,
+  .microbiology-report-deliverables,
+  .microbiology-claim-group,
+  .microbiology-related-grid {
+    border-radius: 20px;
+  }
+
+  .microbiology-method-content {
+    padding: 24px;
+  }
+
+  .microbiology-method-content h3 {
+    font-size: 25px;
+  }
+
+  .microbiology-method-content p {
+    font-size: 14px;
+  }
+
+  .microbiology-methods-note {
+    margin-top: 24px;
+    padding-top: 20px;
+  }
+
+  .microbiology-methods-note p {
+    font-size: 13px;
+  }
+
+  .microbiology-panel-grid,
+  .microbiology-panel-dark .microbiology-panel-grid,
+  .microbiology-report-grid {
+    gap: 26px;
+  }
+
+  .microbiology-panel-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .microbiology-panel-content > p {
+    font-size: 14px;
+  }
+
+  .microbiology-panel-endpoints {
+    grid-template-columns: 1fr;
+    margin: 8px 0 24px;
+    padding: 0;
+  }
+
+  .microbiology-panel-endpoints > div,
+  .microbiology-panel-endpoints > div:first-child,
+  .microbiology-panel-endpoints > div:last-child {
+    padding: 18px 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--micro-border);
+  }
+
+  .microbiology-panel-endpoints > div:last-child {
+    border-bottom: 0;
+  }
+
+  .microbiology-panel-endpoints h3 {
+    margin-bottom: 6px;
+    font-size: 18px;
+  }
+
+  .microbiology-panel-endpoints p {
+    font-size: 13px;
+  }
+
+  .microbiology-panel-control {
+    padding: 18px;
+  }
+
+  .microbiology-panel-control strong {
+    font-size: 19px;
+  }
+
+  .microbiology-endpoint-title h3 {
+    font-size: 28px;
+  }
+
+  .microbiology-endpoint-content > p {
+    margin-bottom: 20px;
+  }
+
+  .microbiology-application-content {
+    padding: 24px;
+  }
+
+  .microbiology-application-content ul {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .microbiology-application-content h3 {
+    margin-bottom: 20px;
+    font-size: 26px;
+  }
+
+  .microbiology-application-content li {
+    font-size: 14px;
+  }
+
+  .microbiology-report-intro > p {
+    font-size: 14px;
+  }
+
+  .microbiology-report-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .microbiology-report-deliverables {
+    padding: 24px;
+  }
+
+  .microbiology-deliverable {
+    padding: 18px 0;
+  }
+
+  .microbiology-deliverable h4 {
+    font-size: 17px;
+  }
+
+  .microbiology-deliverable p {
+    font-size: 13px;
+  }
+
+  .microbiology-benefits-grid,
+  .microbiology-claims-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .microbiology-benefit,
+  .microbiology-benefit:nth-child(odd),
+  .microbiology-benefit:nth-child(even) {
+    padding: 24px 0;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .microbiology-benefit:first-child {
+    padding-top: 0;
+  }
+
+  .microbiology-benefit:last-child {
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+
+  .microbiology-benefit h3 {
+    margin-bottom: 16px;
+    font-size: 24px;
+  }
+
+  .microbiology-claim-group h3 {
+    margin-bottom: 18px;
+  }
+
+  .microbiology-claims-disclaimer {
+    margin-top: 24px;
+    padding-left: 14px;
+  }
+
+  .microbiology-related-section {
+    padding-top: 40px;
+  }
+
+  .microbiology-related-grid {
+    gap: 24px;
+    padding: 24px;
+  }
+
+  .microbiology-related-grid h2 {
+    font-size: 28px;
+  }
+
+  .microbiology-related-grid p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .microbiology-primary-btn,
+  .microbiology-link,
+  .microbiology-link span,
+  .microbiology-primary-btn span,
+  .microbiology-method-image img {
+    transition: none;
+  }
+
+  .microbiology-method-card:hover img,
+  .microbiology-link:hover span,
+  .microbiology-primary-btn:hover span {
+    transform: none;
+  }
+}

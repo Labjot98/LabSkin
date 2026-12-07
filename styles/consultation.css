@@ -1,0 +1,876 @@
+/* =========================================
+   CONSULTATION PAGE
+========================================= */
+
+.consultation-page {
+  --consultation-primary: var(--primary, #082d4b);
+  --consultation-accent: #0bb4aa;
+  --consultation-text: var(--text, #526574);
+  --consultation-surface: #f5f7f8;
+  --consultation-border: #dce4e8;
+  --consultation-radius: 24px;
+  --consultation-navbar-height: 88px;
+}
+
+.consultation-page *,
+.consultation-page *::before,
+.consultation-page *::after {
+  box-sizing: border-box;
+}
+
+.consultation-section {
+  display: flex;
+  align-items: center;
+  min-height: calc(100vh - var(--consultation-navbar-height));
+  min-height: calc(100svh - var(--consultation-navbar-height));
+  padding: clamp(36px, 5vh, 64px) 0;
+  scroll-margin-top: var(--consultation-navbar-height);
+}
+
+/* =========================================
+   SHARED TYPOGRAPHY
+========================================= */
+
+.consultation-section-heading {
+  max-width: 1000px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.consultation-section-heading h2,
+.consultation-capabilities-intro h2,
+.consultation-expertise-content h2 {
+  margin: 0 0 22px;
+  color: var(--consultation-primary);
+  font-size: clamp(38px, min(4.2vw, 7vh), 64px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+}
+
+.consultation-section-heading h2 span,
+.consultation-capabilities-intro h2 span,
+.consultation-expertise-content h2 span {
+  display: block;
+  color: var(--consultation-accent);
+}
+
+.consultation-section-heading > p {
+  max-width: 720px;
+  margin: 0 auto;
+  color: var(--consultation-text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.consultation-capabilities-intro > p,
+.consultation-expertise-content > p {
+  margin: 0 0 18px;
+  color: var(--consultation-text);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   SHARED BUTTON
+========================================= */
+
+.consultation-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-height: 52px;
+  padding: 14px 28px;
+  border: 1px solid var(--consultation-primary);
+  border-radius: 999px;
+  background: var(--consultation-primary);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    background 0.25s ease,
+    color 0.25s ease;
+}
+
+.consultation-primary-btn:hover {
+  background: transparent;
+  color: var(--consultation-primary);
+}
+
+.consultation-primary-btn:focus-visible,
+.consultation-service-card:focus-visible {
+  outline: 2px solid var(--consultation-accent);
+  outline-offset: 5px;
+}
+
+/* =========================================
+   CONSULTATION CAPABILITIES
+========================================= */
+
+.consultation-capabilities-section {
+  background: var(--consultation-surface);
+}
+
+.consultation-capabilities-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.95fr)
+    minmax(0, 1.05fr);
+  align-items: center;
+  gap: clamp(40px, 6vw, 90px);
+}
+
+.consultation-capabilities-intro > p {
+  max-width: 580px;
+}
+
+.consultation-capabilities-image {
+  height: clamp(240px, 38svh, 420px);
+  margin-top: 28px;
+  overflow: hidden;
+  border-radius: var(--consultation-radius);
+  background: var(--consultation-border);
+}
+
+.consultation-capabilities-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.consultation-capabilities-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.consultation-capability {
+  padding: clamp(16px, 2.5vh, 28px) 0;
+  border-bottom: 1px solid var(--consultation-border);
+}
+
+.consultation-capability:first-child {
+  padding-top: 0;
+}
+
+.consultation-capability:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+
+.consultation-capability h3 {
+  margin: 0 0 10px;
+  color: var(--consultation-primary);
+  font-size: clamp(20px, 2vw, 27px);
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.035em;
+}
+
+.consultation-capability p {
+  margin: 0;
+  color: var(--consultation-text);
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+/* =========================================
+   RESEARCH APPROACH
+========================================= */
+
+.consultation-approach-section {
+  background: #fff;
+}
+
+.consultation-approach-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-width: 1300px;
+  margin: 0 auto;
+  border-top: 2px solid var(--consultation-accent);
+}
+
+.consultation-step {
+  position: relative;
+  padding: clamp(26px, 4vh, 44px) clamp(22px, 2.5vw, 38px);
+  border-right: 1px solid var(--consultation-border);
+}
+
+.consultation-step:first-child {
+  padding-left: 0;
+}
+
+.consultation-step:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.consultation-step-number {
+  display: block;
+  margin-bottom: 24px;
+  color: var(--consultation-accent);
+  font-size: clamp(44px, 4.8vw, 72px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.065em;
+}
+
+.consultation-step h3 {
+  margin: 0 0 16px;
+  color: var(--consultation-primary);
+  font-size: clamp(23px, 2.2vw, 30px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.045em;
+}
+
+.consultation-step p {
+  margin: 0;
+  color: var(--consultation-text);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.consultation-approach-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  max-width: 1300px;
+  margin: 24px auto 0;
+  padding: 28px 32px;
+  border: 1px solid var(--consultation-border);
+  border-radius: 20px;
+  background: var(--consultation-surface);
+}
+
+.consultation-approach-footer p {
+  max-width: 780px;
+  margin: 0;
+  color: var(--consultation-text);
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.consultation-approach-footer .consultation-primary-btn {
+  flex-shrink: 0;
+}
+
+/* =========================================
+   SCIENTIFIC EXPERTISE
+========================================= */
+
+.consultation-expertise-section {
+  background: var(--consultation-primary);
+}
+
+.consultation-expertise-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 0.95fr)
+    minmax(0, 1.05fr);
+  align-items: stretch;
+  gap: clamp(36px, 5vw, 80px);
+}
+
+.consultation-expertise-image {
+  position: relative;
+  min-height: clamp(400px, 65svh, 650px);
+  overflow: hidden;
+  border-radius: var(--consultation-radius);
+  background: #163e5b;
+}
+
+.consultation-expertise-image img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.consultation-expertise-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.consultation-expertise-content h2 {
+  color: #fff;
+}
+
+.consultation-expertise-content .consultation-lead {
+  margin: 0 0 18px;
+  color: #fff;
+  font-size: clamp(19px, 1.8vw, 25px);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -0.025em;
+}
+
+.consultation-expertise-content > p:not(.consultation-lead) {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.consultation-expertise-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 24px;
+  margin: 12px 0 30px;
+}
+
+.consultation-expertise-list > div {
+  display: flex;
+  align-items: center;
+  min-height: 58px;
+  padding: 14px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.consultation-expertise-list > div:nth-last-child(-n + 2) {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.consultation-expertise-content .consultation-primary-btn {
+  border-color: #fff;
+  background: #fff;
+  color: var(--consultation-primary);
+}
+
+.consultation-expertise-content .consultation-primary-btn:hover {
+  background: transparent;
+  color: #fff;
+}
+
+/* =========================================
+   RELATED SCIENTIFIC SERVICES
+========================================= */
+
+.consultation-services-section {
+  background: var(--consultation-surface);
+}
+
+.consultation-services-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.consultation-service-card {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  grid-column: span 2;
+  min-height: clamp(220px, 32svh, 320px);
+  padding: 26px;
+  overflow: hidden;
+  border-radius: var(--consultation-radius);
+  background: var(--consultation-primary);
+  text-decoration: none;
+}
+
+.consultation-service-card:nth-child(4) {
+  grid-column: 2 / span 2;
+}
+
+.consultation-service-card:nth-child(5) {
+  grid-column: 4 / span 2;
+}
+
+.consultation-service-card::before,
+.consultation-service-card::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+}
+
+.consultation-service-card::before {
+  z-index: -2;
+  background-image: var(--consultation-card-image);
+  background-position: center;
+  background-size: cover;
+  transition: transform 0.6s ease;
+}
+
+.consultation-service-card::after {
+  z-index: -1;
+  background: linear-gradient(
+    180deg,
+    rgba(5, 25, 42, 0.12) 0%,
+    rgba(5, 25, 42, 0.65) 45%,
+    rgba(5, 25, 42, 0.94) 100%
+  );
+}
+
+.consultation-service-card:hover::before {
+  transform: scale(1.06);
+}
+
+.consultation-service-content h3 {
+  margin: 0 0 10px;
+  color: #fff;
+  font-size: clamp(24px, 2.4vw, 32px);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.045em;
+}
+
+.consultation-service-content p {
+  margin: 0 0 18px;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 13px;
+  line-height: 1.65;
+}
+
+.consultation-service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1.5;
+}
+
+.consultation-service-link > span {
+  color: var(--consultation-accent);
+  font-size: 20px;
+  transition: transform 0.25s ease;
+}
+
+.consultation-service-card:hover .consultation-service-link > span {
+  transform: translateX(5px);
+}
+
+/* =========================================
+   COMPACT DESKTOP
+========================================= */
+
+@media (min-width: 1001px) and (max-height: 850px) {
+  .consultation-section {
+    padding: 30px 0;
+  }
+
+  .consultation-section-heading {
+    margin-bottom: 26px;
+  }
+
+  .consultation-section-heading h2,
+  .consultation-capabilities-intro h2,
+  .consultation-expertise-content h2 {
+    margin-bottom: 16px;
+    font-size: clamp(34px, min(3.7vw, 7vh), 54px);
+  }
+
+  .consultation-capabilities-intro > p,
+  .consultation-expertise-content > p {
+    margin-bottom: 12px;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .consultation-capabilities-image {
+    height: clamp(200px, 34svh, 320px);
+    margin-top: 22px;
+  }
+
+  .consultation-capability {
+    padding: 16px 0;
+  }
+
+  .consultation-capability h3 {
+    margin-bottom: 7px;
+    font-size: clamp(19px, 1.8vw, 24px);
+  }
+
+  .consultation-capability p {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .consultation-step {
+    padding-top: 28px;
+    padding-bottom: 28px;
+  }
+
+  .consultation-step-number {
+    margin-bottom: 18px;
+    font-size: 52px;
+  }
+
+  .consultation-step h3 {
+    margin-bottom: 12px;
+    font-size: clamp(22px, 2vw, 27px);
+  }
+
+  .consultation-approach-footer {
+    margin-top: 18px;
+    padding: 22px 28px;
+  }
+
+  .consultation-expertise-image {
+    min-height: clamp(360px, 60svh, 500px);
+  }
+
+  .consultation-expertise-content .consultation-lead {
+    margin-bottom: 14px;
+    font-size: 19px;
+  }
+
+  .consultation-expertise-list {
+    margin: 8px 0 24px;
+  }
+
+  .consultation-expertise-list > div {
+    min-height: 48px;
+    padding: 10px 0;
+    font-size: 13px;
+  }
+
+  .consultation-services-grid {
+    gap: 16px;
+  }
+
+  .consultation-service-card {
+    min-height: clamp(190px, 29svh, 245px);
+    padding: 22px;
+  }
+
+  .consultation-service-content h3 {
+    margin-bottom: 8px;
+    font-size: clamp(22px, 2.2vw, 28px);
+  }
+
+  .consultation-service-content p {
+    margin-bottom: 12px;
+  }
+}
+
+/* =========================================
+   SMALL DESKTOP
+========================================= */
+
+@media (max-width: 1200px) {
+  .consultation-capabilities-grid,
+  .consultation-expertise-grid {
+    gap: 36px;
+  }
+
+  .consultation-step {
+    padding-right: 24px;
+    padding-left: 24px;
+  }
+
+  .consultation-services-grid {
+    gap: 18px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .consultation-section {
+    min-height: auto;
+    padding: 64px 0;
+  }
+
+  .consultation-section-heading {
+    margin-bottom: 36px;
+  }
+
+  .consultation-section-heading h2,
+  .consultation-capabilities-intro h2,
+  .consultation-expertise-content h2 {
+    font-size: clamp(36px, 5.5vw, 54px);
+  }
+
+  .consultation-capabilities-grid,
+  .consultation-expertise-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .consultation-capabilities-intro > p {
+    max-width: 800px;
+  }
+
+  .consultation-capabilities-image {
+    height: auto;
+    aspect-ratio: 16 / 8;
+  }
+
+  .consultation-capability {
+    padding: 24px 0;
+  }
+
+  .consultation-capability h3 {
+    font-size: 25px;
+  }
+
+  .consultation-capability p {
+    font-size: 15px;
+  }
+
+  .consultation-approach-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .consultation-step {
+    padding: 30px;
+  }
+
+  .consultation-step:nth-child(2) {
+    padding-right: 0;
+    border-right: 0;
+  }
+
+  .consultation-step:nth-child(3) {
+    padding-left: 0;
+  }
+
+  .consultation-step:nth-child(-n + 2) {
+    border-bottom: 1px solid var(--consultation-border);
+  }
+
+  .consultation-step-number {
+    margin-bottom: 20px;
+    font-size: 60px;
+  }
+
+  .consultation-approach-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .consultation-expertise-image {
+    min-height: 0;
+    aspect-ratio: 16 / 9;
+  }
+
+  .consultation-expertise-content {
+    max-width: 850px;
+  }
+
+  .consultation-expertise-list > div {
+    min-height: 60px;
+    font-size: 15px;
+  }
+
+  .consultation-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 800px;
+  }
+
+  .consultation-service-card,
+  .consultation-service-card:nth-child(4),
+  .consultation-service-card:nth-child(5) {
+    grid-column: auto;
+    min-height: 300px;
+  }
+
+  .consultation-service-card:last-child {
+    grid-column: 1 / -1;
+    width: calc((100% - 20px) / 2);
+    justify-self: center;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .consultation-section {
+    padding: 48px 0;
+    scroll-margin-top: 80px;
+  }
+
+  .consultation-section-heading {
+    margin-bottom: 28px;
+  }
+
+  .consultation-section-heading h2,
+  .consultation-capabilities-intro h2,
+  .consultation-expertise-content h2 {
+    margin-bottom: 18px;
+    font-size: clamp(34px, 8.5vw, 46px);
+    line-height: 1.08;
+    letter-spacing: -0.055em;
+  }
+
+  .consultation-section-heading > p,
+  .consultation-capabilities-intro > p,
+  .consultation-expertise-content > p {
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .consultation-primary-btn {
+    width: 100%;
+    min-height: 50px;
+    padding: 14px 20px;
+    font-size: 13px;
+  }
+
+  .consultation-capabilities-grid,
+  .consultation-expertise-grid {
+    gap: 28px;
+  }
+
+  .consultation-capabilities-image,
+  .consultation-expertise-image {
+    border-radius: 20px;
+    aspect-ratio: 4 / 3;
+  }
+
+  .consultation-capabilities-image {
+    margin-top: 24px;
+  }
+
+  .consultation-capability {
+    padding: 22px 0;
+  }
+
+  .consultation-capability h3 {
+    margin-bottom: 9px;
+    font-size: 22px;
+  }
+
+  .consultation-capability p {
+    font-size: 14px;
+  }
+
+  .consultation-approach-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .consultation-step,
+  .consultation-step:first-child,
+  .consultation-step:nth-child(2),
+  .consultation-step:nth-child(3),
+  .consultation-step:last-child {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    gap: 8px 18px;
+    padding: 24px 0;
+    border-right: 0;
+    border-bottom: 1px solid var(--consultation-border);
+  }
+
+  .consultation-step:last-child {
+    border-bottom: 0;
+  }
+
+  .consultation-step-number {
+    grid-row: 1 / span 2;
+    margin: 0;
+    font-size: 44px;
+  }
+
+  .consultation-step h3 {
+    margin: 0;
+    font-size: 23px;
+  }
+
+  .consultation-step p {
+    grid-column: 2;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .consultation-approach-footer {
+    gap: 22px;
+    margin-top: 20px;
+    padding: 24px;
+    border-radius: 20px;
+  }
+
+  .consultation-approach-footer p {
+    font-size: 14px;
+  }
+
+  .consultation-expertise-content .consultation-lead {
+    margin-bottom: 16px;
+    font-size: 19px;
+  }
+
+  .consultation-expertise-list {
+    grid-template-columns: 1fr;
+    margin: 16px 0 26px;
+  }
+
+  .consultation-expertise-list > div {
+    min-height: 52px;
+    padding: 14px 0;
+    font-size: 14px;
+  }
+
+  .consultation-expertise-list > div:nth-last-child(-n + 2) {
+    border-bottom: 0;
+  }
+
+  .consultation-expertise-list > div:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+  }
+
+  .consultation-services-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    max-width: 440px;
+  }
+
+  .consultation-service-card,
+  .consultation-service-card:nth-child(4),
+  .consultation-service-card:nth-child(5),
+  .consultation-service-card:last-child {
+    grid-column: auto;
+    width: 100%;
+    min-height: 300px;
+    padding: 24px;
+    border-radius: 20px;
+  }
+
+  .consultation-service-content h3 {
+    font-size: 29px;
+  }
+
+  .consultation-service-content p {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .consultation-primary-btn,
+  .consultation-service-card::before,
+  .consultation-service-link > span {
+    transition: none;
+  }
+
+  .consultation-service-card:hover::before,
+  .consultation-service-card:hover .consultation-service-link > span {
+    transform: none;
+  }
+}

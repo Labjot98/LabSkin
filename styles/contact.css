@@ -120,6 +120,10 @@
    FORM CARD
 ========================================= */
 
+#labskin-contact-form:target {
+  scroll-margin-top: 104px;
+}
+
 .contact-form-card {
   background: #ffffff;
   border-radius: 26px;

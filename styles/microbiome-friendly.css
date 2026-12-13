@@ -1,0 +1,696 @@
+/* =========================
+   MICROBIOME FRIENDLY PAGE
+========================= */
+
+.microbiome-page {
+  --microbiome-accent: #0bb4aa;
+  --microbiome-light: #f4f9fd;
+
+  background: #ffffff;
+  overflow: clip;
+}
+
+.microbiome-page *,
+.microbiome-page *::before,
+.microbiome-page *::after {
+  box-sizing: border-box;
+}
+
+.microbiome-container {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* =========================
+   SHARED BUTTONS
+========================= */
+
+.microbiome-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 54px;
+  padding: 16px 30px;
+
+  background: var(--primary);
+  color: #ffffff;
+
+  border: 1px solid var(--primary);
+  border-radius: 999px;
+
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.microbiome-btn-outline {
+  background: transparent;
+  color: var(--primary);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.microbiome-hero {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+
+  min-height: max(620px, calc(100svh - 88px));
+  padding: 64px 40px;
+
+  overflow: hidden;
+
+  background-color: var(--dark);
+  background-image: url("https://labskin.co.uk/wp-content/uploads/2025/02/microbiome-friendly.png");
+  background-size: cover;
+  background-position: center right;
+  background-repeat: no-repeat;
+}
+
+.microbiome-hero::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background: linear-gradient(
+    90deg,
+    rgba(6, 44, 77, 0.98) 0%,
+    rgba(6, 44, 77, 0.94) 25%,
+    rgba(6, 44, 77, 0.85) 45%,
+    rgba(6, 44, 77, 0.3) 75%,
+    rgba(6, 44, 77, 0.05) 100%
+  );
+}
+
+.microbiome-hero-content {
+  width: 100%;
+  max-width: 740px;
+  min-width: 0;
+}
+
+.microbiome-hero-content h1 {
+  margin: 0 0 28px;
+
+  color: #ffffff;
+  font-size: clamp(48px, 5.5vw, 80px);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.065em;
+}
+
+.microbiome-hero-content h1 span {
+  display: block;
+  color: var(--microbiome-accent);
+}
+
+.microbiome-hero-content p {
+  max-width: 650px;
+  margin: 0 0 18px;
+
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.microbiome-hero-content .microbiome-hero-intro {
+  margin-bottom: 22px;
+
+  color: #ffffff;
+  font-size: clamp(18px, 1.5vw, 21px);
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: -0.025em;
+}
+
+.microbiome-hero-content p:last-of-type {
+  margin-bottom: 0;
+}
+
+.microbiome-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+
+  margin-top: 32px;
+}
+
+/* Hero Buttons */
+
+.microbiome-hero .microbiome-btn {
+  background: #ffffff;
+  border-color: #ffffff;
+  color: var(--primary);
+}
+
+.microbiome-hero .microbiome-btn-outline {
+  background: transparent;
+  border-color: rgba(255, 255, 255, 0.7);
+  color: #ffffff;
+}
+
+/* =========================
+   SHARED SPLIT SECTIONS
+========================= */
+
+.microbiome-split-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 70px;
+}
+
+.microbiome-section-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  min-width: 0;
+}
+
+.microbiome-section-content h2 {
+  margin: 0 0 28px;
+
+  color: var(--dark);
+  font-size: clamp(40px, 4.2vw, 62px);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.06em;
+}
+
+.microbiome-section-content h2 span {
+  color: var(--microbiome-accent);
+}
+
+.microbiome-section-content p {
+  margin: 0 0 18px;
+
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.85;
+}
+
+.microbiome-section-content p:last-of-type {
+  margin-bottom: 0;
+}
+
+.microbiome-section-content .microbiome-btn {
+  margin-top: 30px;
+}
+
+/* =========================
+   CERTIFICATION STANDARD
+========================= */
+
+.microbiome-standard-section {
+  display: flex;
+  align-items: center;
+
+  padding: 60px 40px;
+
+  background: var(--microbiome-light);
+}
+
+.microbiome-standard-image {
+  width: 100%;
+  min-width: 0;
+
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.microbiome-standard-image img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  object-fit: contain;
+}
+
+/* =========================
+   ANCHORED IN SKIN SCIENCE
+========================= */
+
+.microbiome-science-section {
+  display: flex;
+  align-items: center;
+
+  padding: 60px 40px;
+
+  background: #ffffff;
+}
+
+.microbiome-science-image {
+  width: 100%;
+  min-width: 0;
+
+  aspect-ratio: 5 / 4;
+
+  overflow: hidden;
+  border-radius: 24px;
+}
+
+.microbiome-science-image img {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.5s ease;
+}
+
+/* =========================
+   CERTIFIED BRANDS
+========================= */
+
+.microbiome-brands-section {
+  width: 100%;
+  padding: 44px 40px;
+
+  background: var(--dark);
+}
+
+.microbiome-brands-section h2 {
+  margin: 0 0 24px;
+
+  color: #ffffff;
+  font-size: clamp(32px, 3.5vw, 46px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+  text-align: center;
+}
+
+.microbiome-testimonial {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0;
+
+  text-align: center;
+}
+
+.microbiome-testimonial blockquote {
+  margin: 0;
+  padding: 0;
+}
+
+.microbiome-testimonial blockquote p {
+  margin: 0;
+
+  color: rgba(255, 255, 255, 0.94);
+  font-size: clamp(17px, 1.6vw, 21px);
+  font-weight: 500;
+  line-height: 1.75;
+  letter-spacing: -0.02em;
+}
+
+.microbiome-testimonial-author {
+  margin-top: 24px;
+}
+
+.microbiome-testimonial-author h3 {
+  margin: 0 0 5px;
+
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.microbiome-testimonial-author span {
+  display: block;
+
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* =========================
+   FINAL CTA
+========================= */
+
+.microbiome-final-cta {
+  position: relative;
+  isolation: isolate;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 40px 0 60px;
+  padding: 64px 40px;
+
+  overflow: hidden;
+
+  background-color: var(--dark);
+  background-image: url("../assets/PIONEERING-1.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.microbiome-final-cta::before {
+  content: "";
+
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background: rgba(5, 40, 85, 0.82);
+}
+
+.microbiome-cta-content {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.microbiome-cta-content h2 {
+  margin: 0 0 20px;
+
+  color: #ffffff;
+  font-size: clamp(34px, 4vw, 56px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+}
+
+.microbiome-cta-content p {
+  max-width: 760px;
+  margin: 0 auto 30px;
+
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 17px;
+  line-height: 1.75;
+}
+
+.microbiome-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 54px;
+  padding: 16px 32px;
+
+  background: #ffffff;
+  color: var(--primary);
+
+  border: 1px solid #ffffff;
+  border-radius: 999px;
+
+  font-size: 15px;
+  font-weight: 800;
+  text-align: center;
+  text-decoration: none;
+
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* =========================
+   HOVER EFFECTS
+========================= */
+
+@media (hover: hover) {
+  .microbiome-btn:hover {
+    background: var(--dark);
+    border-color: var(--dark);
+    color: #ffffff;
+
+    transform: translateY(-3px);
+    box-shadow: 0 14px 35px rgba(15, 23, 42, 0.12);
+  }
+
+  .microbiome-btn-outline:hover {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+  }
+
+  .microbiome-hero .microbiome-btn:hover {
+    background: transparent;
+    border-color: #ffffff;
+    color: #ffffff;
+  }
+
+  .microbiome-hero .microbiome-btn-outline:hover {
+    background: #ffffff;
+    border-color: #ffffff;
+    color: var(--primary);
+  }
+
+  .microbiome-science-image:hover img {
+    transform: scale(1.04);
+  }
+
+  .microbiome-cta-btn:hover {
+    background: transparent;
+    color: #ffffff;
+
+    transform: translateY(-3px);
+  }
+}
+
+/* =========================
+   RESPONSIVE — SMALL DESKTOP
+========================= */
+
+@media (max-width: 1200px) {
+  .microbiome-hero,
+  .microbiome-standard-section,
+  .microbiome-science-section,
+  .microbiome-brands-section,
+  .microbiome-final-cta {
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+
+  .microbiome-split-grid {
+    gap: 45px;
+  }
+
+  .microbiome-hero-content {
+    max-width: 680px;
+  }
+}
+
+/* =========================
+   RESPONSIVE — TABLET
+========================= */
+
+@media (max-width: 1000px) {
+  .microbiome-hero {
+    min-height: 620px;
+    padding: 60px 32px;
+
+    background-position: center;
+  }
+
+  .microbiome-hero::before {
+    background: linear-gradient(
+      90deg,
+      rgba(6, 44, 77, 0.96),
+      rgba(6, 44, 77, 0.78)
+    );
+  }
+
+  .microbiome-hero-content {
+    max-width: 680px;
+  }
+
+  .microbiome-hero-content h1 {
+    font-size: clamp(44px, 7vw, 68px);
+  }
+
+  .microbiome-split-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .microbiome-standard-section .microbiome-section-content {
+    order: -1;
+  }
+
+  .microbiome-standard-image {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .microbiome-science-image {
+    aspect-ratio: 16 / 10;
+  }
+
+  .microbiome-brands-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+}
+
+/* =========================
+   RESPONSIVE — MOBILE
+========================= */
+
+@media (max-width: 680px) {
+  .microbiome-hero {
+    min-height: calc(100svh - 88px);
+    padding: 48px 20px;
+
+    background-position: center;
+  }
+
+  .microbiome-hero::before {
+    background: rgba(6, 44, 77, 0.88);
+  }
+
+  .microbiome-hero-content h1 {
+    margin-bottom: 24px;
+
+    font-size: clamp(38px, 10vw, 52px);
+    line-height: 1.06;
+    letter-spacing: -0.055em;
+  }
+
+  .microbiome-hero-content p {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .microbiome-hero-content .microbiome-hero-intro {
+    font-size: 18px;
+  }
+
+  .microbiome-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+
+    margin-top: 28px;
+  }
+
+  .microbiome-hero-actions .microbiome-btn {
+    width: 100%;
+  }
+
+  /* Split Sections */
+
+  .microbiome-standard-section,
+  .microbiome-science-section {
+    padding: 48px 20px;
+  }
+
+  .microbiome-split-grid {
+    gap: 28px;
+  }
+
+  .microbiome-section-content h2 {
+    margin-bottom: 22px;
+
+    font-size: clamp(34px, 8.5vw, 44px);
+    line-height: 1.1;
+  }
+
+  .microbiome-section-content p {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .microbiome-section-content .microbiome-btn {
+    margin-top: 24px;
+  }
+
+  .microbiome-standard-image,
+  .microbiome-science-image {
+    border-radius: 20px;
+  }
+
+  .microbiome-science-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  /* Certified Brands */
+
+  .microbiome-brands-section {
+    padding: 36px 24px;
+  }
+
+  .microbiome-brands-section h2 {
+    margin-bottom: 20px;
+    font-size: 32px;
+  }
+
+  .microbiome-testimonial blockquote p {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .microbiome-testimonial-author {
+    margin-top: 20px;
+  }
+
+  /* Final CTA */
+
+  .microbiome-final-cta {
+    margin: 24px 0 40px;
+    padding: 48px 20px;
+  }
+
+  .microbiome-cta-content h2 {
+    font-size: 34px;
+  }
+
+  .microbiome-cta-content p {
+    margin-bottom: 24px;
+
+    font-size: 15px;
+    line-height: 1.75;
+  }
+}
+
+/* =========================
+   ACCESSIBILITY
+========================= */
+
+.microbiome-page a:focus-visible {
+  outline: 3px solid var(--microbiome-accent);
+  outline-offset: 5px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .microbiome-page *,
+  .microbiome-page *::before,
+  .microbiome-page *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .microbiome-page *:hover,
+  .microbiome-science-image:hover img {
+    transform: none !important;
+  }
+}

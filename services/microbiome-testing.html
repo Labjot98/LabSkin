@@ -34,6 +34,7 @@
     <link rel="stylesheet" href="../styles/services.css" />
     <link rel="stylesheet" href="../styles/microbiome.css" />
     <link rel="stylesheet" href="../styles/footer.css" />
+    <script defer src="../scripts/navigation.js"></script>
   </head>
 
   <body>
@@ -47,92 +48,87 @@
           <img src="../assets/labskin-white.png" alt="Labskin" />
         </a>
 
-        <ul class="nav-menu">
-          <!-- Services -->
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <ul class="nav-menu" id="site-menu">
           <li class="dropdown">
-            <a href="#">
+            <button type="button" aria-expanded="false">
               Services
               <svg class="dropdown-icon" viewBox="0 0 24 24">
                 <path d="M6 9L12 15L18 9" />
               </svg>
-            </a>
+            </button>
 
             <div class="dropdown-menu">
-              <a href="./contract-research.html">Research Projects</a>
-              <a href="./microbiome-testing.html">Microbiome Testing</a>
-              <a href="./microbiology.html">Microbiology</a>
-              <a href="./histology.html">Histology</a>
-              <a href="./cell-based-assays.html">Cell Based Assays</a>
-              <a href="./consultation.html">Consultation</a>
+              <a href="../services/contract-research.html">Research Projects</a>
+              <a href="../services/microbiome-testing.html"
+                >Microbiome Testing</a
+              >
+              <a href="../services/microbiology.html">Microbiology</a>
+              <a href="../services/histology.html">Histology</a>
+              <a href="../services/cell-based-assays.html">Cell Based Assays</a>
+              <a href="../services/consultation.html">Consultation</a>
             </div>
           </li>
 
-          <!-- Models -->
           <li class="dropdown">
-            <a href="#">
+            <button type="button" aria-expanded="false">
               Models
               <svg class="dropdown-icon" viewBox="0 0 24 24">
                 <path d="M6 9L12 15L18 9" />
               </svg>
-            </a>
+            </button>
 
             <div class="dropdown-menu">
               <a href="../models/labskin-s.html">Labskin-S</a>
               <a href="../models/labskin-ad.html">Labskin-AD</a>
               <a href="../models/labskin-m.html">Labskin-M</a>
               <a href="../models/labskin-mel.html">Labskin-Mel</a>
-              <a href="../models/labskin-wounded.html">
-                Labskin-Wound Healing
-              </a>
+              <a href="../models/labskin-wounded.html">Labskin-Wound Healing</a>
             </div>
           </li>
 
-          <!-- Industries -->
           <li class="dropdown">
-            <a href="#">
+            <button type="button" aria-expanded="false">
               Industries
               <svg class="dropdown-icon" viewBox="0 0 24 24">
                 <path d="M6 9L12 15L18 9" />
               </svg>
-            </a>
+            </button>
 
             <div class="dropdown-menu">
-              <a href="./cosm-and-skincare.html"> Cosmetics &amp; Skincare </a>
-              <a href="./pharma.html">Pharmaceutical</a>
-              <a href="./biotech.html">Biotech</a>
-              <a href="./academic.html">Academia</a>
-              <a href="./woundheadling.html">Wound Healing</a>
+              <a href="../industries/cosm-and-skincare.html"
+                >Cosmetics &amp; Skincare</a
+              >
+              <a href="../industries/pharma.html">Pharmaceutical</a>
+              <a href="../industries/biotech.html">Biotech</a>
+              <a href="../industries/academic.html">Academia</a>
+              <a href="../industries/woundheadling.html">Wound Healing</a>
             </div>
           </li>
 
-          <!-- Resources -->
           <li class="dropdown">
-            <a href="#">
+            <button type="button" aria-expanded="false">
               Resources
               <svg class="dropdown-icon" viewBox="0 0 24 24">
                 <path d="M6 9L12 15L18 9" />
               </svg>
-            </a>
+            </button>
 
             <div class="dropdown-menu">
-              <a href="#">Latest News</a>
-              <a href="#">Publications</a>
-              <a href="#">Case Studies</a>
-              <a href="#">White Papers</a>
-              <a href="#">Posters</a>
+              <a href="../resources/latest-news.html">Latest News</a>
+              <a href="../resources/publications.html">Publications</a>
+              <a href="../resources/case-studies.html">Case Studies</a>
+              <a href="../resources/white-papers.html">White Papers</a>
+              <a href="../resources/posters.html">Posters</a>
+              <a href="../resources/application-notes.html">Application Notes</a>
             </div>
           </li>
 
-          <li>
-            <a href="../about-us.html">About Us</a>
-          </li>
-
-          <li>
-            <a href="../contact.html">Contact Us</a>
-          </li>
+          <li><a href="../about-us.html">About Us</a></li>
+          <li><a href="../contact.html">Contact Us</a></li>
         </ul>
 
-        <a href="../contact.html" class="cta-btn"> Discuss Your Project </a>
+        <a href="../contact.html" class="cta-btn">Discuss Your Project</a>
       </nav>
     </header>
     <main class="microbiome-page">
@@ -858,19 +854,20 @@
             <div class="footer-column">
               <h4>Company</h4>
               <a href="../about-us.html">About Us</a>
-              <a href="#">Our Science</a>
-              <a href="#">Latest News</a>
-              <a href="#">Careers</a>
+              <a href="../about-us.html#why-labskin">Our Science</a>
+              <a href="../resources/latest-news.html">Latest News</a>
+              <a href="mailto:info@labskin.co.uk?subject=Careers">Careers</a>
               <a href="../contact.html">Contact Us</a>
             </div>
 
             <!-- Resources -->
             <div class="footer-column">
               <h4>Resources</h4>
-              <a href="#">Publications</a>
-              <a href="#">Case Studies</a>
-              <a href="#">Posters</a>
-              <a href="#">White Papers</a>
+              <a href="../resources/publications.html">Publications</a>
+              <a href="../resources/case-studies.html">Case Studies</a>
+              <a href="../resources/posters.html">Posters</a>
+              <a href="../resources/white-papers.html">White Papers</a>
+              <a href="../resources/application-notes.html">Application Notes</a>
             </div>
           </div>
 
@@ -913,8 +910,8 @@
           <p>&copy; 2026 LabSkin Ltd. All rights reserved.</p>
 
           <div class="footer-bottom-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
+            <a href="https://labskin.co.uk/index.php/privacy-policy/">Privacy Policy</a>
+            <a href="https://labskin.co.uk/index.php/terms-and-conditions/">Terms of Service</a>
           </div>
         </div>
       </div>

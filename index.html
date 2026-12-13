@@ -31,23 +31,25 @@
     <link rel="stylesheet" href="./styles/navbar.css" />
     <link rel="stylesheet" href="./styles/style.css" />
     <link rel="stylesheet" href="./styles/footer.css" />
+    <script defer src="./scripts/navigation.js"></script>
   </head>
   <body>
     <header class="header">
       <!-- Navbar -->
       <nav class="navbar">
-        <a href="#" class="logo">
-          <img src="assets/labskin-white.png" alt="Labskin" />
+        <a href="./index.html" class="logo">
+          <img src="./assets/labskin-white.png" alt="Labskin" />
         </a>
 
-        <ul class="nav-menu">
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <ul class="nav-menu" id="site-menu">
           <li class="dropdown">
-            <a href="#">
+            <button type="button" aria-expanded="false">
               Services
               <svg class="dropdown-icon" viewBox="0 0 24 24">
                 <path d="M6 9L12 15L18 9" />
               </svg>
-            </a>
+            </button>
 
             <div class="dropdown-menu">
               <a href="./services/contract-research.html">Research Projects</a>
@@ -62,12 +64,12 @@
           </li>
 
           <li class="dropdown">
-            <a href="#">
+            <button type="button" aria-expanded="false">
               Models
               <svg class="dropdown-icon" viewBox="0 0 24 24">
                 <path d="M6 9L12 15L18 9" />
               </svg>
-            </a>
+            </button>
 
             <div class="dropdown-menu">
               <a href="./models/labskin-s.html">Labskin-S</a>
@@ -79,12 +81,12 @@
           </li>
 
           <li class="dropdown">
-            <a href="#">
+            <button type="button" aria-expanded="false">
               Industries
               <svg class="dropdown-icon" viewBox="0 0 24 24">
                 <path d="M6 9L12 15L18 9" />
               </svg>
-            </a>
+            </button>
 
             <div class="dropdown-menu">
               <a href="./industries/cosm-and-skincare.html"
@@ -98,19 +100,20 @@
           </li>
 
           <li class="dropdown">
-            <a href="#">
+            <button type="button" aria-expanded="false">
               Resources
               <svg class="dropdown-icon" viewBox="0 0 24 24">
                 <path d="M6 9L12 15L18 9" />
               </svg>
-            </a>
+            </button>
 
             <div class="dropdown-menu">
-              <a href="#">Latest News</a>
-              <a href="#">Publications</a>
-              <a href="#">Case Studies</a>
-              <a href="#">White Papers</a>
-              <a href="#">Posters</a>
+              <a href="./resources/latest-news.html">Latest News</a>
+              <a href="./resources/publications.html">Publications</a>
+              <a href="./resources/case-studies.html">Case Studies</a>
+              <a href="./resources/white-papers.html">White Papers</a>
+              <a href="./resources/posters.html">Posters</a>
+              <a href="./resources/application-notes.html">Application Notes</a>
             </div>
           </li>
 
@@ -118,7 +121,7 @@
           <li><a href="./contact.html">Contact Us</a></li>
         </ul>
 
-        <a href="#" class="cta-btn"> Discuss Your Project </a>
+        <a href="./contact.html" class="cta-btn">Discuss Your Project</a>
       </nav>
     </header>
 
@@ -377,7 +380,7 @@
                 Discover how Labskin’s 3D human skin models support more
                 relevant and reliable research outcomes.
               </p>
-              <a href="#" class="news-link">Learn more</a>
+              <a href="./resources/latest-news.html" class="news-link">Learn more</a>
             </div>
           </article>
 
@@ -391,7 +394,7 @@
                 Learn how microbiome-enabled models help researchers explore
                 product performance and skin health.
               </p>
-              <a href="#" class="news-link">Learn more</a>
+              <a href="./resources/latest-news.html" class="news-link">Learn more</a>
             </div>
           </article>
 
@@ -408,13 +411,13 @@
                 From cosmetics to pharmaceuticals, Labskin provides practical
                 model-led solutions for industry challenges.
               </p>
-              <a href="#" class="news-link">Learn more</a>
+              <a href="./resources/latest-news.html" class="news-link">Learn more</a>
             </div>
           </article>
         </div>
 
         <div class="news-cta">
-          <a href="resources.html" class="resources-btn">
+          <a href="./resources/latest-news.html" class="resources-btn">
             Check All Resources
           </a>
         </div>
@@ -506,7 +509,7 @@
         </div>
 
         <div class="client-feedback-cta">
-          <a href="testimonials.html" class="client-feedback-btn">
+          <a href="https://labskin.co.uk/index.php/client-feedback/" class="client-feedback-btn">
             Read All Testimonials
           </a>
         </div>
@@ -521,7 +524,7 @@
           testing, research and product development projects today.
         </p>
 
-        <button class="contact-banner-btn" type="button">Contact Us</button>
+        <a class="contact-banner-btn" href="./contact.html">Contact Us</a>
       </div>
     </section>
 
@@ -553,18 +556,19 @@
             <div class="footer-column">
               <h4>Company</h4>
               <a href="./about-us.html">About Us</a>
-              <a href="#">Our Science</a>
-              <a href="#">Latest News</a>
-              <a href="#">Careers</a>
-              <a href="#">Contact Us</a>
+              <a href="./about-us.html#why-labskin">Our Science</a>
+              <a href="./resources/latest-news.html">Latest News</a>
+              <a href="mailto:info@labskin.co.uk?subject=Careers">Careers</a>
+              <a href="./contact.html">Contact Us</a>
             </div>
 
             <div class="footer-column">
               <h4>Resources</h4>
-              <a href="#">Publications</a>
-              <a href="#">Case Studies</a>
-              <a href="#">Posters</a>
-              <a href="#">White Papers</a>
+              <a href="./resources/publications.html">Publications</a>
+              <a href="./resources/case-studies.html">Case Studies</a>
+              <a href="./resources/posters.html">Posters</a>
+              <a href="./resources/white-papers.html">White Papers</a>
+              <a href="./resources/application-notes.html">Application Notes</a>
             </div>
           </div>
 
@@ -607,8 +611,8 @@
           <p>&copy; 2026 LabSkin Ltd. All rights reserved.</p>
 
           <div class="footer-bottom-links">
-            <a href="#">Privacy Policy</a>
-            <a href="#">Terms of Service</a>
+            <a href="https://labskin.co.uk/index.php/privacy-policy/">Privacy Policy</a>
+            <a href="https://labskin.co.uk/index.php/terms-and-conditions/">Terms of Service</a>
           </div>
         </div>
       </div>

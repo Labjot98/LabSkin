@@ -35,18 +35,32 @@
   </head>
   <body>
     <header class="header">
-      <!-- Navbar -->
-      <nav class="navbar">
+      <nav class="navbar" aria-label="Main navigation">
+        <!-- Logo -->
         <a href="./index.html" class="logo">
           <img src="./assets/labskin-white.png" alt="Labskin" />
         </a>
 
-        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-menu">Menu</button>
+        <!-- Mobile Hamburger -->
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="site-menu"
+        >
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </button>
+
+        <!-- Navigation Menu -->
         <ul class="nav-menu" id="site-menu">
+          <!-- Services -->
           <li class="dropdown">
             <button type="button" aria-expanded="false">
               Services
-              <svg class="dropdown-icon" viewBox="0 0 24 24">
+              <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M6 9L12 15L18 9" />
               </svg>
             </button>
@@ -63,10 +77,11 @@
             </div>
           </li>
 
+          <!-- Models -->
           <li class="dropdown">
             <button type="button" aria-expanded="false">
               Models
-              <svg class="dropdown-icon" viewBox="0 0 24 24">
+              <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M6 9L12 15L18 9" />
               </svg>
             </button>
@@ -80,10 +95,11 @@
             </div>
           </li>
 
+          <!-- Industries -->
           <li class="dropdown">
             <button type="button" aria-expanded="false">
               Industries
-              <svg class="dropdown-icon" viewBox="0 0 24 24">
+              <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M6 9L12 15L18 9" />
               </svg>
             </button>
@@ -99,10 +115,11 @@
             </div>
           </li>
 
+          <!-- Resources -->
           <li class="dropdown">
             <button type="button" aria-expanded="false">
               Resources
-              <svg class="dropdown-icon" viewBox="0 0 24 24">
+              <svg class="dropdown-icon" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M6 9L12 15L18 9" />
               </svg>
             </button>
@@ -117,11 +134,24 @@
             </div>
           </li>
 
-          <li><a href="./about-us.html">About Us</a></li>
-          <li><a href="./contact.html">Contact Us</a></li>
+          <!-- About Us -->
+          <li>
+            <a href="./about-us.html">About Us</a>
+          </li>
+
+          <!-- Contact Us -->
+          <li>
+            <a href="./contact.html">Contact Us</a>
+          </li>
+
+          <!-- Mobile CTA -->
+          <li class="mobile-cta">
+            <a href="./contact.html">Discuss Your Project</a>
+          </li>
         </ul>
 
-        <a href="./contact.html" class="cta-btn">Discuss Your Project</a>
+        <!-- Desktop CTA -->
+        <a href="./contact.html" class="cta-btn"> Discuss Your Project </a>
       </nav>
     </header>
 
